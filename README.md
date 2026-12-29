@@ -26,22 +26,25 @@ The simulation is **deterministic**: the same scene, seed and inputs always give
 
 ## Start
 
-You need Git and Node 22 or newer. There is nothing to install or build.
+You need [Node 22 or newer](https://nodejs.org). Install Runback with one command, then make a project in any folder:
 
 ```sh
-git clone https://github.com/tgakathunderr/runback.git
-cd runback
-node bin/runback.js new ../my-game --kind 2d
+npm install -g https://github.com/tgakathunderr/runback/archive/refs/tags/v0.1.0-beta.tar.gz
+runback new my-game --kind 2d
 ```
 
-Then open your agent in `my-game`, next to the `runback` folder. The folder contains an `.mcp.json` that gives it the Runback tools and an `AGENTS.md` that tells it how to begin. Agents without MCP can use the same commands in a shell; `node bin/runback.js help` lists them.
+Then open your agent in `my-game`. The folder contains an `.mcp.json` that gives it the Runback tools and an `AGENTS.md` that tells it how to begin. Agents without MCP can use the same commands in a shell; `runback help` lists them.
+
+If PowerShell says that running scripts is disabled, write `runback.cmd` instead of `runback`.
+
+**Without installing:** [download the ZIP](https://github.com/tgakathunderr/runback/archive/refs/tags/v0.1.0-beta.zip) and unpack it, or clone this repository. Then open a terminal in that folder and write `node bin/runback.js` wherever this page says `runback`.
 
 [Getting started](docs/getting-started.md) leads you from an empty folder to a finished small game.
 
 To watch, to play the game yourself, or to arrange its scenes with the mouse:
 
 ```sh
-node bin/runback.js studio --project my-game
+runback studio --project my-game
 ```
 
 ![The studio while arranging a scene: a crate with handles to move it, and its fields beside the picture](docs/img/studio.jpg)
@@ -57,8 +60,8 @@ The engine comes with a library of about 250 plants, buildings, props, heroes, e
 ![Some of the library side by side: trees, a windmill, a knight, a wolf, vehicles, a chest, a portal](docs/img/library.png)
 
 ```sh
-node bin/runback.js library tree
-node bin/runback.js take hero coin chest flag --project my-game
+runback library tree
+runback take hero coin chest flag --project my-game
 ```
 
 An agent does the same with the tool `library`, and in the studio they are under **Add**.
@@ -74,20 +77,20 @@ A material is a line of text, not a program for the graphics card. Each formula 
 
 ![A meadow: glowing lava, a force field, a slime that burns away, moss on a boulder, grass in the wind](docs/img/formulas.png)
 
-A mistake in a formula is found before the game starts, with a hint about what to write instead. `node bin/runback.js guide paint` has the words and a dozen recipes.
+A mistake in a formula is found before the game starts, with a hint about what to write instead. `runback guide paint` has the words and a dozen recipes.
 
 You can start from a finished game instead: `--kind emberwood`, `--kind lighthouse`, `--kind wrecking-pier`, `--kind two-lanterns`, `--kind night-post` or `--kind last-ferry`.
 
 To give the game to people, `export` makes one HTML file. `--as app`, `windows`, `mac`, `linux`, `android` or `ios` makes the other kinds. The last four are experimental; see [Building a game](docs/building.md).
 
 ```sh
-node bin/runback.js export --as windows --project my-game
+runback export --as windows --project my-game
 ```
 
 To play a game for several people online, `host` serves it. Someone opens a room and shares the link:
 
 ```sh
-node bin/runback.js host --project my-game
+runback host --project my-game
 ```
 
 ## A real session
@@ -171,7 +174,7 @@ test beatable: FAIL
 | Library | About 250 ready-made things to copy into a game: plants, buildings, props, pickups, doors, heroes, enemies, vehicles, effects, textures, skies, 2D art, menus, sounds, music and behaviour |
 | Tools | Command line, MCP server, studio with timeline, branches, a scene editor and an editor for every kind of file, tests, a profiler that names the slow script, a multiplayer host |
 
-The manual is written for agents and generated from the engine's own schema, so it can't describe a field that doesn't exist: run `node bin/runback.js guide`, or read [docs/manual.md](docs/manual.md).
+The manual is written for agents and generated from the engine's own schema, so it can't describe a field that doesn't exist: run `runback guide`, or read [docs/manual.md](docs/manual.md).
 
 ## The examples
 

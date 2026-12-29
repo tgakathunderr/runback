@@ -1,9 +1,9 @@
 # Building a game
 
-`export` turns a project into something people can play. Run it in the Runback folder:
+`export` turns a project into something people can play. Run it in the folder that contains the project:
 
 ```sh
-node bin/runback.js export --as windows --project ../my-game
+runback export --as windows --project my-game
 ```
 
 Without `--as` you get the web page. Results go into the project's `dist` folder.
@@ -25,14 +25,14 @@ If you try an experimental build, please report what happened.
 - **Name and icon.** The icon is a picture of the first scene. `"icon": "a-sprite"` in `runback.json` chooses another.
 - **Identifier.** Set `"id": "com.example.mygame"` in `runback.json` before you put a game in an app store. It can't change afterwards.
 - **Signing.** Runback doesn't sign programs. Without a certificate of your own, Windows and macOS warn people before the first start.
-- **Check.** `node bin/runback.js check --project ../my-game` should say `PASS`.
+- **Check.** `runback check --project my-game` should say `PASS`.
 
 ## Online games
 
 People on one computer can play together without any setup. To play over the internet, somebody has to run the host:
 
 ```sh
-node bin/runback.js host --project ../my-game
+runback host --project my-game
 ```
 
 It answers only to your own computer. `--open` also lets other devices in your network in. For the internet, put it behind a web server with HTTPS, and name its address in `runback.json` so that the other builds find it:
