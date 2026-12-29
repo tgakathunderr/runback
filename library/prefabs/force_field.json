@@ -1,0 +1,15 @@
+{
+  "mesh": {
+    "shape": "sphere",
+    "size": 3,
+    "color": "#3d9bff",
+    "opacity": 0.9,
+    "shadow": false,
+    "paint": {
+      "k": 1,
+      "opacity": "k * (0.08 + pow(edge, 2) + 0.3 * smooth(0.12, 0, abs(fract(y * 1.5 - t * 0.6) - 0.5)))",
+      "glow": "k * (0.4 + 2.5 * pow(edge, 3))"
+    }
+  },
+  "pos": [0, 1, 0]
+}

@@ -1,0 +1,24 @@
+{
+  "mesh": "ada",
+  "character": {"speed": 4.4, "jump": 1.25, "radius": 0.32, "height": 1.75},
+  "tags": ["person"],
+  "script": "friend",
+  "animator": {
+    "rules": [
+      {"when": "!grounded", "play": "jump"},
+      {"when": "speed > 2.6", "play": "run"},
+      {"when": "speed > 0.2", "play": "walk"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "children": {
+    "lantern": {
+      "mesh": "lantern",
+      "attach": "hand_r",
+      "pos": [0, -0.42, 0.04],
+      "children": {
+        "flame": {"light": {"kind": "point", "color": "#ffb066", "power": 1.5, "range": 7.5}, "pos": [0, 0.1, 0]}
+      }
+    }
+  }
+}

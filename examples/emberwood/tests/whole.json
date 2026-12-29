@@ -1,0 +1,10 @@
+{
+  "scene": "level1",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "right+jump:14 left:14 right:14 right+jump:8 wait:20 right+jump:62 left+jump:24 right:24 right+jump:8 right:4 right+jump:24 left:4 right:24 right+jump:24 right:40 right+jump:40 right:8 right+jump:4 left+jump:4 right:80 right+jump:4 right:4 wait:4 right+jump:4 right:40 wait:24 left+jump:24 right:40 right+jump:24 right:40 left+jump:4 right+jump:8 left+jump:8 right+jump:20 left:12 wait:8 jump:24 left:4 left+jump:14 left:40 left+jump:40 right:14 right+jump:8 left:14 left+jump:14 jump:24 left+jump:4 right+jump:40 right:18 left+jump:4 right:24 left+jump:8 right+jump:8 right:14 jump:40 right+jump:4 right:24 right+jump:24 jump:28 left:8 right:4 right+jump:32 left+jump:14 right:8 jump:40 left+jump:40 wait:40 left:4 wait:24 left+jump:4 right+jump:14 wait:44 right:8 right+jump:24 left:7 right:12 jump:24 right:24 left:8 jump:2 wait:8 right+jump:64 jump:14 wait:18 left+jump:4 left:40 jump:4 right:84 left:4 left+jump:8 right:40 left:22 jump:40 right:8 left:4 wait:7 right+jump:20 left:14 right:54 right+jump:8 left+jump:8 right:24 jump:4 right+jump:2",
+      "expect": ["w.outcome === 'win'"]
+    }
+  ]
+}

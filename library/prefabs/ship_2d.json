@@ -1,0 +1,25 @@
+{
+  "tags": ["player"],
+  "sprite": {"image": "ship_2d", "size": [1.4, 1.1], "layer": 5},
+  "body": {"trigger": true, "shape": "box", "size": [1, 0.6, 1]},
+  "script": [
+    "ship",
+    {"use": "shooter", "shot": "bolt_2d", "from": [0, 0, 1], "every": 0.18},
+    {"use": "health", "max": 3, "show": "health", "end": "lose"}
+  ],
+  "children": {
+    "jet": {
+      "particles": {
+        "rate": 40,
+        "life": 0.3,
+        "speed": 4,
+        "dir": [-1, 0, 0],
+        "spread": 0.15,
+        "size": [0.22, 0],
+        "colors": ["#ffe28a", "#ff6a2a"],
+        "glow": 2
+      },
+      "pos": [-0.75, 0, 0]
+    }
+  }
+}

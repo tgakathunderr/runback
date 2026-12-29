@@ -1,0 +1,7 @@
+{
+  "tags": ["enemy"],
+  "mesh": "ghost",
+  "pos": [0, 0.8, 0],
+  "body": {"trigger": true, "shape": "capsule", "size": [0.8, 1.3, 0.8]},
+  "script": ["haunt", {"use": "health", "max": 2}]
+}

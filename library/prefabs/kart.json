@@ -1,0 +1,14 @@
+{
+  "tags": ["car", "player"],
+  "mesh": "kart",
+  "body": {"mass": 1.5, "shape": "box", "size": [1, 0.4, 1.9], "offset": [0, 0.08, 0], "friction": 0.3},
+  "car": {"speed": 16, "accel": 13, "steer": 38, "lean": 0},
+  "script": "motor",
+  "children": {
+    "fl": {"prefab": "tyre", "pos": [0.58, -0.18, 0.7], "scale": [0.6, 0.6, 0.6]},
+    "fr": {"prefab": "tyre", "pos": [-0.58, -0.18, 0.7], "scale": [0.6, 0.6, 0.6]},
+    "rl": {"prefab": "tyre", "pos": [0.58, -0.18, -0.7], "scale": [0.6, 0.6, 0.6]},
+    "rr": {"prefab": "tyre", "pos": [-0.58, -0.18, -0.7], "scale": [0.6, 0.6, 0.6]},
+    "motor": {"sound": {"play": "motor", "loop": true, "volume": 0.5, "range": 40}}
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "slug", "size": [1.1, 0.8], "fps": 4, "layer": 4},
+  "body": {"trigger": true, "size": [0.8, 0.6, 1]},
+  "script": [{"use": "patrol", "range": 1.6, "speed": 1.6}, {"use": "hazard", "stompable": true}]
+}

@@ -1,0 +1,6 @@
+{
+  "pattern": "bark",
+  "colors": ["#8a6547", "#4c3524"],
+  "cells": 5,
+  "size": 256
+}

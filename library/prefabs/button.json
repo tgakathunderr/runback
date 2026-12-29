@@ -1,0 +1,6 @@
+{
+  "mesh": "button_base",
+  "body": {"trigger": true, "shape": "cylinder", "size": [1.1, 0.5, 1.1], "offset": [0, 0.3, 0]},
+  "script": {"use": "button", "opens": "gate"},
+  "children": {"plate": {"mesh": "button_plate", "pos": [0, 0.1, 0]}}
+}

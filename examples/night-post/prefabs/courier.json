@@ -1,0 +1,25 @@
+{
+  "mesh": "courier",
+  "tags": ["hero"],
+  "character": {"speed": 7, "jump": 1.2, "radius": 0.32, "height": 1.75},
+  "script": "courier",
+  "animator": {
+    "rules": [
+      {"when": "!grounded", "play": "jump"},
+      {"when": "speed > 3", "play": "run"},
+      {"when": "speed > 0.2", "play": "walk"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "children": {
+    "bag": {"mesh": "bag", "attach": "spine", "pos": [0.05, 0, -0.2]},
+    "lantern": {
+      "mesh": "lantern",
+      "attach": "hand_r",
+      "pos": [0, -0.42, 0.04],
+      "children": {
+        "flame": {"light": {"kind": "point", "color": "#ffb066", "power": 1.1, "range": 7}, "pos": [0, 0.1, 0]}
+      }
+    }
+  }
+}

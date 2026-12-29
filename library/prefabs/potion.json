@@ -1,0 +1,6 @@
+{
+  "tags": ["potion", "pickup"],
+  "body": {"trigger": true, "shape": "sphere", "size": [1, 1, 1], "offset": [0, 0.7, 0]},
+  "script": {"use": "pickup", "count": "", "heal": 3, "sound": "heal"},
+  "children": {"look": {"mesh": "potion", "pos": [0, 0.7, 0], "scale": [1, 1, 1], "script": "bob"}}
+}

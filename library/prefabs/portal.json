@@ -1,0 +1,21 @@
+{
+  "mesh": "portal",
+  "body": {"trigger": true, "shape": "box", "size": [1.4, 2.2, 0.7], "offset": [0, 1.2, 0]},
+  "script": {"use": "portal", "to": ""},
+  "children": {
+    "light": {"light": {"kind": "point", "color": "#9a74ff", "power": 1.6, "range": 7}, "pos": [0, 1.4, 0.8]},
+    "motes": {
+      "particles": {
+        "rate": 16,
+        "life": 1.2,
+        "speed": 0.6,
+        "spread": 1,
+        "area": [1.6, 1.8, 0.2],
+        "size": [0.1, 0],
+        "colors": ["#d8c8ff", "#7a4cff"],
+        "glow": 2.5
+      },
+      "pos": [0, 1.35, 0]
+    }
+  }
+}

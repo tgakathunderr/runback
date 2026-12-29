@@ -1,0 +1,19 @@
+{
+  "tags": ["friend"],
+  "mesh": "villager",
+  "character": {"radius": 0.32, "height": 1.7, "control": "script", "speed": 4},
+  "animator": {
+    "rules": [
+      {"when": "swimming", "play": "swim"},
+      {"when": "!grounded && vy > 0", "play": "jump"},
+      {"when": "!grounded", "play": "fall"},
+      {"when": "speed > 3", "play": "run"},
+      {"when": "speed > 0.2", "play": "walk"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "script": ["wander", {"use": "talk", "lines": ["Hello! Nice to see somebody new.", "Mind the well, it is deep."]}],
+  "children": {
+    "says": {"ui": {"kind": "text", "text": "", "font": 18, "back": "#1d2630", "visible": false, "size": [0, 0]}}
+  }
+}

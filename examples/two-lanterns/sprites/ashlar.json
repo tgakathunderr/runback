@@ -1,0 +1,7 @@
+{
+  "pattern": "stone",
+  "colors": ["#9a958c", "#5a554f"],
+  "size": 256,
+  "cells": 4,
+  "seed": 8
+}

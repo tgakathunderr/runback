@@ -1,0 +1,5 @@
+{
+  "mesh": {"size": [1.2, 0.8, 1], "color": "#e8c07d", "texture": "brick"},
+  "body": {"mass": 0.6, "friction": 0.55},
+  "tags": ["block"]
+}

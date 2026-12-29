@@ -1,0 +1,9 @@
+{
+  "parts": [
+    {"shape": "sphere", "size": 0.44, "color": "#f1c9a0"},
+    {"shape": "cylinder", "size": [0.62, 0.06, 0.62], "pos": [0, 0.12, 0], "color": "#e2b33c"},
+    {"shape": "cone", "size": [0.44, 0.26, 0.44], "pos": [0, 0.27, 0], "color": "#e2b33c"},
+    {"shape": "box", "size": [0.06, 0.06, 0.04], "pos": [-0.09, 0, 0.21], "color": "#1b1b22"},
+    {"shape": "box", "size": [0.06, 0.06, 0.04], "pos": [0.09, 0, 0.21], "color": "#1b1b22"}
+  ]
+}

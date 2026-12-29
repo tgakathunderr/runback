@@ -1,0 +1,7 @@
+{
+  "pattern": "tiles",
+  "colors": ["#8b8f98", "#4d515b"],
+  "size": 256,
+  "cells": 4,
+  "seed": 3
+}

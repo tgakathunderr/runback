@@ -1,0 +1,10 @@
+{
+  "parts": [
+    {"shape": "cylinder", "size": [5, 1, 5], "pos": [0, 0.1, 0], "color": "#8f8a80"},
+    {"shape": "tube", "path": [[0, 0.5, 0, 2.1], [0, 6.6, 0, 1.4]], "sides": 14, "color": "#f4ead8"},
+    {"shape": "cone", "size": [3.6, 2, 3.6], "pos": [0, 7.5, 0], "color": "#a8452f"},
+    {"size": [1, 1.9, 0.3], "pos": [0, 1.4, 2], "color": "#2f6f73"},
+    {"size": [0.6, 0.7, 0.3], "pos": [0, 4, 1.7], "color": "#ffd890", "glow": 0.9},
+    {"shape": "cylinder", "size": [0.3, 1.6, 0.3], "pos": [0, 6.7, 1.6], "rot": [90, 0, 0], "color": "#5a4334"}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "parts": [
+    {
+      "shape": "sphere",
+      "sides": 14,
+      "size": [0.7, 0.6, 0.7],
+      "pos": [0, 0, 0],
+      "color": "#c8442f",
+      "rough": 0.35
+    },
+    {
+      "shape": "cylinder",
+      "size": [0.2, 0.7, 0.2],
+      "pos": [0, 0, 0.45],
+      "color": "#4a4f57",
+      "metal": 0.9,
+      "rough": 0.45,
+      "rot": [90, 0, 0]
+    },
+    {
+      "shape": "cylinder",
+      "size": [0.28, 0.14, 0.28],
+      "pos": [0, 0, 0.78],
+      "color": "#4a4f57",
+      "metal": 0.9,
+      "rough": 0.45,
+      "rot": [90, 0, 0]
+    },
+    {
+      "shape": "sphere",
+      "sides": 8,
+      "size": [0.16, 0.16, 0.16],
+      "pos": [0, 0.22, 0.26],
+      "color": "#ffe07a",
+      "glow": 2
+    }
+  ]
+}

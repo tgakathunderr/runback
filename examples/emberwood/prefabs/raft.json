@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "plank", "size": [2.4, 0.4]},
+  "body": {"kind": "kinematic"},
+  "mover": {"path": [[0, 0, 0], [6, 0, 0]], "speed": 2.2, "wait": 0.4}
+}

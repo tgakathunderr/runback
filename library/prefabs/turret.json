@@ -1,0 +1,7 @@
+{
+  "tags": ["enemy"],
+  "mesh": "turret_base",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.9, 1.2, 0.9], "offset": [0, 0.6, 0]},
+  "script": ["turret", {"use": "health", "max": 3}],
+  "children": {"head": {"mesh": "turret_head", "pos": [0, 0.9, 0]}}
+}

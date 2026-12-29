@@ -1,0 +1,31 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio-lighthouse",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "bin/runback.js",
+        "studio",
+        "--port",
+        "4711",
+        "--project",
+        "examples/lighthouse"
+      ],
+      "port": 4711
+    },
+    {
+      "name": "studio-emberwood",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "bin/runback.js",
+        "studio",
+        "--port",
+        "4712",
+        "--project",
+        "examples/emberwood"
+      ],
+      "port": 4712
+    }
+  ]
+}

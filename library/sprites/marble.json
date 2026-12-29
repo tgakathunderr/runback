@@ -1,0 +1,6 @@
+{
+  "pattern": "marble",
+  "colors": ["#f7f4ee", "#a7a3a0"],
+  "cells": 3,
+  "size": 256
+}

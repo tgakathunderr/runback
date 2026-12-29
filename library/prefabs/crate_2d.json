@@ -1,0 +1,5 @@
+{
+  "tags": ["crate"],
+  "sprite": {"image": "crate_2d", "size": [1, 1], "layer": 2},
+  "body": {"shape": "box", "size": [0.98, 0.98, 1], "mass": 0.8, "friction": 0.6}
+}

@@ -1,0 +1,4 @@
+{
+  "mesh": "pillar",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.72, 3.9, 0.72], "offset": [0, 1.95, 0]}
+}

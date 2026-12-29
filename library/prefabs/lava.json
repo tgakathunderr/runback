@@ -1,0 +1,15 @@
+{
+  "mesh": {
+    "size": [10, 0.6, 10],
+    "color": "#ffffff",
+    "texture": "lava",
+    "tile": [3, 3],
+    "scroll": [0.02, 0.03],
+    "glow": 0.9,
+    "shadow": false
+  },
+  "pos": [0, 0, 0],
+  "body": {"trigger": true},
+  "script": {"use": "hurt", "much": 1},
+  "children": {"glow": {"light": {"kind": "point", "color": "#ff6a2a", "power": 1.5, "range": 12}, "pos": [0, 1.5, 0]}}
+}

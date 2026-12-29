@@ -1,0 +1,10 @@
+{
+  "wave": "noise",
+  "freq": 420,
+  "to": 300,
+  "time": 4,
+  "attack": 1.2,
+  "decay": 0.8,
+  "volume": 0.22,
+  "loop": true
+}

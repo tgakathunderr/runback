@@ -1,0 +1,10 @@
+{
+  "parts": [
+    {"shape": "box", "size": [0.62, 1.2, 0.1], "pos": [-2.56, 1.67, 2.53], "color": "#ffffff"},
+    {"shape": "box", "size": [0.62, 1.2, 0.1], "pos": [-1.84, 1.67, 2.53], "color": "#ffffff"},
+    {"shape": "box", "size": [0.62, 1.2, 0.1], "pos": [1.84, 1.67, 2.53], "color": "#ffffff"},
+    {"shape": "box", "size": [0.62, 1.2, 0.1], "pos": [2.56, 1.67, 2.53], "color": "#ffffff"},
+    {"shape": "box", "size": [0.1, 1.2, 1.2], "pos": [3.53, 1.67, 0], "color": "#ffffff"},
+    {"shape": "box", "size": [0.1, 1.2, 1.2], "pos": [-3.53, 1.67, 0], "color": "#ffffff"}
+  ]
+}

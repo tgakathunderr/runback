@@ -1,0 +1,6 @@
+{
+  "mesh": "shield",
+  "attach": "forearm_l",
+  "pos": [0.08, -0.14, 0.02],
+  "rot": [0, 90, 0]
+}

@@ -1,0 +1,6 @@
+{
+  "pattern": "cobble",
+  "colors": ["#a7a196", "#5c574e"],
+  "cells": 6,
+  "size": 256
+}

@@ -1,0 +1,1 @@
+{"mesh": {"shape": "poplar", "color": "#4c7a3b"}, "body": {"kind": "static", "shape": "box", "size": [0.5, 4, 0.5], "offset": [0, 2, 0]}}

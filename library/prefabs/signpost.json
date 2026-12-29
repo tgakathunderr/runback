@@ -1,0 +1,4 @@
+{
+  "mesh": "signpost",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.14, 1.6, 0.14], "offset": [0, 0.8, 0]}
+}

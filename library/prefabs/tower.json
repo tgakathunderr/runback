@@ -1,0 +1,4 @@
+{
+  "mesh": "tower",
+  "body": {"kind": "static", "shape": "mesh"}
+}

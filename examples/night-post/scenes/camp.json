@@ -1,0 +1,26 @@
+{
+  "note": "A fire that somebody keeps going. It warms whoever stands near.",
+  "entities": {
+    "ground": {
+      "mesh": {"size": [40, 1, 40], "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "flakes": {"prefab": "snowfall", "pos": [0, 11, 0]},
+    "fire": {"prefab": "campfire", "pos": [0, 0, 0]},
+    "log1": {"prefab": "log", "pos": [-2.3, 0.22, 0.4], "rot": [90, 80, 0]},
+    "log2": {"prefab": "log", "pos": [1.6, 0.22, 1.9], "rot": [90, -35, 0]},
+    "fir1": {"prefab": "fir", "pos": [16.79, -0.12, -15.81], "rot": [0, 58, 0], "scale": 1.42},
+    "fir2": {"prefab": "fir", "pos": [-11.79, -0.12, -17.07], "rot": [0, 57, 0], "scale": 1.04},
+    "fir3": {"prefab": "fir", "pos": [17.88, -0.12, -0.86], "rot": [0, 251, 0], "scale": 1.09},
+    "fir4": {"prefab": "fir", "pos": [-8.27, -0.12, 0.87], "rot": [0, 167, 0], "scale": 1.49},
+    "fir5": {"prefab": "fir", "pos": [12.41, -0.12, 7.69], "rot": [0, 161, 0], "scale": 1.19},
+    "fir6": {"prefab": "fir", "pos": [10.76, -0.12, -18.14], "rot": [0, 238, 0], "scale": 0.87},
+    "fir7": {"prefab": "fir", "pos": [-14.26, -0.12, 4.32], "rot": [0, 62, 0], "scale": 0.93},
+    "fir8": {"prefab": "fir", "pos": [4.86, -0.12, -12.7], "rot": [0, 302, 0], "scale": 1.04},
+    "fir9": {"prefab": "fir", "pos": [15.92, -0.12, 18.43], "rot": [0, 359, 0], "scale": 1.18},
+    "fir10": {"prefab": "fir", "pos": [4.38, -0.12, 8.2], "rot": [0, 46, 0], "scale": 1.13},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

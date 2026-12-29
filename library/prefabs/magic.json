@@ -1,0 +1,13 @@
+{
+  "particles": {
+    "rate": 26,
+    "life": 1.1,
+    "speed": 0.9,
+    "spread": 0.3,
+    "area": [0.9, 0.1, 0.9],
+    "size": [0.12, 0],
+    "colors": ["#c8b0ff", "#5ac8ff"],
+    "glow": 3
+  },
+  "children": {"light": {"light": {"kind": "point", "color": "#a88aff", "power": 0.9, "range": 5}, "pos": [0, 0.7, 0]}}
+}

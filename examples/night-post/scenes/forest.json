@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "ground": {
+      "mesh": {"shape": "drifts", "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": {"kind": "static", "shape": "mesh"}
+    },
+    "flakes": {"prefab": "snowfall", "pos": [0, 11, 0]},
+    "fir1": {"prefab": "fir", "pos": [3.02, 0.08, 16.69], "rot": [0, 26, 0], "scale": 1.06},
+    "fir2": {"prefab": "fir", "pos": [-7.15, -0.04, -17.45], "rot": [0, 156, 0], "scale": 1.24},
+    "fir3": {"prefab": "fir", "pos": [8.69, 0.19, 0.54], "rot": [0, 181, 0], "scale": 1.18},
+    "fir4": {"prefab": "fir", "pos": [4.22, 0.38, 7.11], "rot": [0, 155, 0], "scale": 1.24},
+    "fir5": {"prefab": "fir", "pos": [6.72, -0.02, -16.82], "rot": [0, 323, 0], "scale": 1.46},
+    "fir6": {"prefab": "fir", "pos": [7.63, -0.07, 17.8], "rot": [0, 166, 0], "scale": 1.38},
+    "fir7": {"prefab": "fir", "pos": [12.79, 0.24, 6.65], "rot": [0, 353, 0], "scale": 1.25},
+    "fir8": {"prefab": "fir", "pos": [2.48, 0.16, -10.42], "rot": [0, 146, 0], "scale": 1.24},
+    "fir9": {"prefab": "fir", "pos": [-2.24, -0.02, -17.66], "rot": [0, 19, 0], "scale": 1},
+    "fir10": {"prefab": "fir", "pos": [17.62, -0.05, -7.11], "rot": [0, 10, 0], "scale": 1.39},
+    "fir11": {"prefab": "fir", "pos": [-11.17, 0.36, -9.55], "rot": [0, 40, 0], "scale": 0.97},
+    "fir12": {"prefab": "fir", "pos": [-1.97, 0.79, -2.5], "rot": [0, 240, 0], "scale": 0.96},
+    "fir13": {"prefab": "fir", "pos": [-16.75, 0.07, 2.5], "rot": [0, 98, 0], "scale": 0.9},
+    "fir14": {"prefab": "fir", "pos": [10.39, 0.37, 12.59], "rot": [0, 274, 0], "scale": 1.01},
+    "fir15": {"prefab": "fir", "pos": [-15.35, -0.04, -7.18], "rot": [0, 225, 0], "scale": 1.33},
+    "fir16": {"prefab": "fir", "pos": [4.24, 0.62, -2.87], "rot": [0, 5, 0], "scale": 1.38},
+    "fir17": {"prefab": "fir", "pos": [-6.76, 0.45, -7.77], "rot": [0, 328, 0], "scale": 1.34},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

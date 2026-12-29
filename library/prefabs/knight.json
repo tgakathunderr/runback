@@ -1,0 +1,10 @@
+{
+  "tags": ["player"],
+  "prefab": "hero",
+  "mesh": "knight",
+  "children": {
+    "helmet": {"mesh": "helmet", "attach": "head", "pos": [0, 0.02, 0]},
+    "shield": {"prefab": "shield"},
+    "sword": {"prefab": "sword"}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "mesh": "brazier",
+  "body": {"trigger": true, "shape": "cylinder", "size": [2.4, 2, 2.4], "offset": [0, 1, 0]},
+  "script": "checkpoint",
+  "children": {
+    "flame": {
+      "particles": {
+        "rate": 30,
+        "life": 0.7,
+        "speed": 1.8,
+        "spread": 0.18,
+        "area": [0.34, 0.1, 0.34],
+        "size": [0.42, 0.04],
+        "colors": ["#8ad8ff", "#2f6bd8"],
+        "glow": 3,
+        "on": false
+      },
+      "pos": [0, 1.05, 0]
+    },
+    "light": {"light": {"kind": "point", "color": "#8ad0ff", "power": 0, "range": 8}, "pos": [0, 1.6, 0]}
+  }
+}

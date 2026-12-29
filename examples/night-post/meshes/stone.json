@@ -1,0 +1,6 @@
+{
+  "parts": [
+    {"shape": "sphere", "size": [1.8, 1.5, 1.6], "pos": [0, 0.1, 0], "color": "#5b6170", "rough": 0.9},
+    {"shape": "sphere", "size": [1.5, 0.7, 1.35], "pos": [0.04, 0.58, 0], "color": "#e4ecf8"}
+  ]
+}

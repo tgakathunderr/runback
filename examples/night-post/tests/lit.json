@@ -1,0 +1,21 @@
+{
+  "note": "A house that got its letter is still lit after it was too far away to exist.",
+  "scene": "valley",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "right+up:135 up:15 right+up:165 up:135 right+up:90 up:75 right+up:30 up:30 right+up:30 up:30 right:45 left:15 right+up:15 up:45 left+up:30 up:30",
+      "expect": "w.get('valley_13_10/house/panes').mesh.glow < 9"
+    },
+    {"play": "wait:120", "expect": "w.get('valley_13_10/house/panes').mesh.glow === 9"},
+    {"play": "down:900", "expect": "w.get('valley_13_10/house') === null"},
+    {
+      "play": "up:900",
+      "expect": [
+        "w.get('valley_13_10/house/panes').mesh.glow === 9",
+        "w.get('valley_13_10/house').is('warm')",
+        "w.vars.letters === 2"
+      ]
+    }
+  ]
+}

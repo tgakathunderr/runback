@@ -1,0 +1,4 @@
+{
+  "mesh": "tent",
+  "body": {"kind": "static", "shape": "mesh"}
+}

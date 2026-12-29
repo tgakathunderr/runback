@@ -1,0 +1,7 @@
+{
+  "tags": ["friend"],
+  "mesh": "dog",
+  "character": {"radius": 0.3, "height": 0.7, "control": "script", "speed": 6.5},
+  "animator": {"rules": [{"when": "speed > 0.2", "play": "trot"}, {"when": "true", "play": "dog_idle"}]},
+  "script": {"use": "wander", "follow": "player", "near": 2}
+}

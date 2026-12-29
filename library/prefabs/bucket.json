@@ -1,0 +1,4 @@
+{
+  "mesh": "bucket",
+  "body": {"shape": "parts", "mass": 0.4}
+}

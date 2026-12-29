@@ -1,0 +1,7 @@
+{
+  "wave": "triangle",
+  "freq": 520,
+  "steps": [1, 1.5, 2],
+  "time": 0.22,
+  "decay": 1.5
+}

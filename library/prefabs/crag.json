@@ -1,0 +1,4 @@
+{
+  "mesh": {"shape": "crag", "color": "#857f76", "rough": 0.95},
+  "body": {"kind": "static", "shape": "mesh"}
+}

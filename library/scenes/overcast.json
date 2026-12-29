@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "mode": "3d",
+    "sky": {"top": "#7d8a96", "bottom": "#b9c2c8", "clouds": 0.9},
+    "ambient": 0.75,
+    "fog": {"color": "#aeb8bf", "near": 15, "far": 90},
+    "effects": {"bloom": 0.2, "ao": 0.7, "saturation": 0.8}
+  },
+  "entities": {
+    "sun": {"light": {"kind": "sun", "color": "#dfe6ec", "power": 0.7, "dir": [-0.2, -0.95, -0.2]}},
+    "ground": {
+      "mesh": {"size": [120, 1, 120], "tile": [40, 40], "rough": 0.95, "color": "#8a9a72", "texture": "grass_ground"},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "hero": {"prefab": "hero", "pos": [0, 0.9, 0]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 3.2, 7], "fov": 55}},
+    "tree_1": {"prefab": "dead_tree", "pos": [6.5, 0, -11.258], "rot": [0, 0, 0]},
+    "tree_2": {"prefab": "dead_tree", "pos": [0.818, 0, -14.978], "rot": [0, 77, 0]},
+    "tree_3": {"prefab": "dead_tree", "pos": [-2.952, 0, -16.742], "rot": [0, 154, 0]},
+    "tree_4": {"prefab": "dead_tree", "pos": [-8.401, 0, -11.199], "rot": [0, 231, 0]},
+    "rain": {"prefab": "rain"}
+  }
+}

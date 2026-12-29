@@ -1,0 +1,4 @@
+{
+  "mesh": {"shape": "meadow", "rough": 0.95},
+  "body": "static"
+}

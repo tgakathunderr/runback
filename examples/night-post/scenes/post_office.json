@@ -1,0 +1,25 @@
+{
+  "note": "Where the round begins.",
+  "entities": {
+    "ground": {
+      "mesh": {"size": [40, 1, 40], "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "flakes": {"prefab": "snowfall", "pos": [0, 11, 0]},
+    "office": {
+      "prefab": "house",
+      "pos": [0, 0, -4],
+      "children": {"panes": {"mesh": {"glow": 9}}, "porch": {"script": {"use": "porch", "open": false}}},
+      "tags": ["warm"]
+    },
+    "fir1": {"prefab": "fir", "pos": [-9.67, -0.12, 17.05], "rot": [0, 334, 0], "scale": 0.81},
+    "fir2": {"prefab": "fir", "pos": [15.67, -0.12, 7.9], "rot": [0, 343, 0], "scale": 1.27},
+    "fir3": {"prefab": "fir", "pos": [14.6, -0.12, -11.75], "rot": [0, 197, 0], "scale": 1.4},
+    "fir4": {"prefab": "fir", "pos": [-18.29, -0.12, -7.52], "rot": [0, 330, 0], "scale": 1.44},
+    "fir5": {"prefab": "fir", "pos": [9.62, -0.12, 2.24], "rot": [0, 20, 0], "scale": 1.33},
+    "fir6": {"prefab": "fir", "pos": [-17.25, -0.12, 1.91], "rot": [0, 131, 0], "scale": 1.29},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

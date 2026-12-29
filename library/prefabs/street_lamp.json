@@ -1,0 +1,5 @@
+{
+  "mesh": "street_lamp",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.3, 3.7, 0.3], "offset": [0, 1.85, 0]},
+  "children": {"light": {"light": {"kind": "point", "color": "#ffcf8a", "power": 1.8, "range": 12}, "pos": [0, 3.4, 0]}}
+}

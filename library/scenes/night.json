@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "mode": "3d",
+    "sky": {"top": "#050816", "bottom": "#1a2340", "stars": 0.8},
+    "ambient": 0.1,
+    "fog": {"color": "#101830", "near": 25, "far": 110},
+    "effects": {"bloom": 0.8, "exposure": 1.3, "tone": "film"}
+  },
+  "entities": {
+    "sun": {"light": {"kind": "sun", "color": "#8fa8e0", "power": 0.5, "dir": [0.4, -0.8, -0.3]}},
+    "ground": {
+      "mesh": {"size": [120, 1, 120], "tile": [40, 40], "rough": 0.95, "color": "#7fa85a", "texture": "grass_ground"},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "hero": {"prefab": "hero", "pos": [0, 0.9, 0]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 3.2, 7], "fov": 55}},
+    "tree_1": {"prefab": "fir", "pos": [6.5, 0, -11.258], "rot": [0, 0, 0]},
+    "tree_2": {"prefab": "fir", "pos": [2.12, 0, -14.849], "rot": [0, 77, 0]},
+    "tree_3": {"prefab": "fir", "pos": [0, 0, -17], "rot": [0, 154, 0]},
+    "tree_4": {"prefab": "fir", "pos": [-5.216, 0, -12.992], "rot": [0, 231, 0]},
+    "tree_5": {"prefab": "fir", "pos": [-8, 0, -13.856], "rot": [0, 308, 0]},
+    "fire": {"prefab": "campfire", "pos": [2.4, 0, -2.5]},
+    "tent": {"prefab": "tent", "pos": [-3.5, 0, -4], "rot": [0, -40, 0]},
+    "fireflies": {"prefab": "fireflies", "pos": [0, 1.2, -4]}
+  }
+}

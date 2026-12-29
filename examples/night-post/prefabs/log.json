@@ -1,0 +1,5 @@
+{
+  "mesh": {"shape": "cylinder", "size": [0.42, 2.1, 0.42], "texture": "bark", "tile": [1, 2]},
+  "body": "static",
+  "children": {}
+}

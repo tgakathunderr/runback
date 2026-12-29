@@ -1,0 +1,4 @@
+{
+  "mesh": "dead_tree",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.48, 2.4, 0.48], "offset": [0, 1.2, 0]}
+}

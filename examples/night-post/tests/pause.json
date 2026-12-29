@@ -1,0 +1,11 @@
+{
+  "note": "The cold waits while the game is paused, and how loud it is stays as it was set.",
+  "scene": "valley",
+  "seed": 1,
+  "steps": [
+    {"play": "left:120 pause", "expect": ["w.paused", "w.get('menu').ui.visible", "w.vars.warmth < 1"]},
+    {"play": "right:600", "expect": ["w.time < 2.1", "w.vars.warmth > 0.9", "w.get('hero').pos[0] < 0"]},
+    {"play": "press(menu/volume=0.4) press(menu/resume) wait:2", "expect": ["!w.paused", "!w.get('menu').ui.visible", "w.saved.volume === 0.4"]},
+    {"play": "left:300 pause wait:5 press(menu/again) wait:3", "expect": ["!w.paused", "w.get('hero').pos[0] === 0", "w.vars.warmth > 0.99", "w.saved.volume === 0.4"]}
+  ]
+}

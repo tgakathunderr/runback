@@ -1,0 +1,60 @@
+{
+  "settings": {
+    "sky": {"top": "#27406b", "bottom": "#f0b48a"},
+    "ambient": 0.45,
+    "fog": {"color": "#e0a98c", "near": 25, "far": 90}
+  },
+  "vars": {"cells": 0, "need": 3, "message": "Bring 3 power cells to the lamp"},
+  "entities": {
+    "sea": {"mesh": {"size": [160, 1, 160], "color": "#2f5a78", "rough": 0.25}, "pos": [0, -1.6, 0]},
+    "island": {
+      "mesh": {"size": [23, 1, 19], "color": "#a99b7c", "texture": "sand", "tile": [12, 10]},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "walls": {
+      "tilemap": {
+        "plane": "xz",
+        "rows": [
+          "####################",
+          "#........#.........#",
+          "#........#.........#",
+          "#..o...........d...#",
+          "#........#.........#",
+          "#........#....#....#",
+          "#........#....#....#",
+          "####..####....#.o..#",
+          "#........#....#....#",
+          "#........#..###....#",
+          "#..#.....#.........#",
+          "#..#.....##..###..##",
+          "#..####............#",
+          "#.................d#",
+          "#...........o......#",
+          "####################"
+        ],
+        "legend": {
+          "#": {"color": "#8c8577", "height": 1.7, "sprite": "stone"},
+          "o": {"prefab": "cell"},
+          "d": {"prefab": "drone"}
+        },
+        "depth": 1.7
+      },
+      "pos": [-10, 0, -8]
+    },
+    "hero": {"prefab": "keeper", "pos": [-4.5, 0.9, 6.5]},
+    "plate": {"prefab": "plate", "pos": [-4.5, 0.05, -1.5], "script": {"use": "plate", "opens": "gate"}},
+    "gate": {
+      "mesh": {"size": [0.5, 1.6, 1], "color": "#c5442c", "metal": 0.6, "rough": 0.4},
+      "body": "static",
+      "pos": [-0.5, 0.8, -4.5],
+      "script": "gate"
+    },
+    "crate": {"prefab": "crate", "pos": [-4.5, 0.5, -4.1]},
+    "tower": {"prefab": "tower", "pos": [7.2, 0, -5.6]},
+    "sun": {"light": {"kind": "sun", "dir": [-0.6, -0.7, -0.45], "color": "#ffd9b0", "power": 1.1}},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 14, 4.6], "fov": 48}},
+    "status": {"ui": {"text": "{cells} of {need} cells", "font": 22}},
+    "hint": {"ui": {"text": "{message}", "anchor": "bottom", "font": 20, "back": "#1b2436", "offset": [0, 24]}}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "particles": {
+    "rate": 9,
+    "life": 2.2,
+    "speed": 0.9,
+    "spread": 0.2,
+    "area": [0.2, 0, 0.2],
+    "size": [0.25, 1],
+    "colors": ["#8d8a86", "#3d3f44"],
+    "glow": 0
+  }
+}

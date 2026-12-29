@@ -1,0 +1,8 @@
+{
+  "prefab": "dog",
+  "tags": ["enemy"],
+  "mesh": "wolf",
+  "scale": [1.35, 1.35, 1.35],
+  "character": {"speed": 5.4, "radius": 0.4, "height": 0.95},
+  "script": [{"use": "guard", "sight": 12, "angle": 80, "patrol": [6, 0, 0], "reach": 1.5}, {"use": "health", "max": 2}]
+}

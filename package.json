@@ -1,0 +1,16 @@
+{
+  "name": "@unikai/runback",
+  "version": "0.1.0",
+  "description": "A lightweight, deterministic game engine whose user is an AI agent.",
+  "type": "module",
+  "bin": { "runback": "bin/runback.js" },
+  "exports": { ".": "./src/index.js", "./node": "./src/node/index.js" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/**\" \"tests/*.test.js\"",
+    "docs": "node scripts/docs.js"
+  },
+  "files": ["bin", "src", "docs", "examples", "library", "AGENTS.md"],
+  "license": "MIT"
+}

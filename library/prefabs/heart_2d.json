@@ -1,0 +1,6 @@
+{
+  "tags": ["heart", "pickup"],
+  "sprite": {"image": "heart_2d", "size": [0.7, 0.7], "layer": 3},
+  "body": {"trigger": true, "shape": "sphere", "size": [0.7, 0.7, 1]},
+  "script": ["bob", {"use": "pickup", "count": "", "heal": 1, "sound": "heal"}]
+}

@@ -1,0 +1,7 @@
+{
+  "parts": [
+    {"shape": "cylinder", "size": [0.76, 0.28, 0.76], "color": "#23262a", "rough": 0.9},
+    {"shape": "cylinder", "size": [0.44, 0.3, 0.44], "color": "#f6ead2", "rough": 0.4},
+    {"size": [0.46, 0.32, 0.1], "color": "#8b9096"}
+  ]
+}

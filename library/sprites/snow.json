@@ -1,0 +1,6 @@
+{
+  "pattern": "sand",
+  "colors": ["#ffffff", "#dfe8f4"],
+  "cells": 3,
+  "size": 256
+}

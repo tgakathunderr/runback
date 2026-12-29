@@ -1,0 +1,8 @@
+{
+  "wave": "saw",
+  "freq": 320,
+  "to": 90,
+  "time": 0.24,
+  "decay": 1.4,
+  "volume": 0.28
+}

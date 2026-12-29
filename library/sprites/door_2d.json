@@ -1,0 +1,37 @@
+{
+  "palette": {"k": "#1d1a26", "w": "#a8683c", "d": "#7a4526", "f": "#5a3420", "y": "#ffd23d"},
+  "frames": [
+    [
+      ".ffffffff.",
+      "ffwwwwwwff",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwydf",
+      "fwdwwdwydf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf",
+      "fwdwwdwwdf"
+    ],
+    [
+      ".ffffffff.",
+      "ffkkkkkkff",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf",
+      "fkkkkkkkkf"
+    ]
+  ]
+}

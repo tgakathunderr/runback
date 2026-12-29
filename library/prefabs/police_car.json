@@ -1,0 +1,5 @@
+{
+  "prefab": "car",
+  "mesh": "police_car",
+  "car": {"speed": 23}
+}

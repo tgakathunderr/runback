@@ -1,0 +1,13 @@
+{
+  "palette": {"k": "#1d1a26", "w": "#ffffff", "r": "#e8384f", "R": "#ff8a96", "d": "#a81f38"},
+  "rows": [
+    ".rrr..rrr.",
+    "rRRrrrrrrr",
+    "rRrrrrrrrr",
+    "rrrrrrrrrr",
+    ".rrrrrrrd.",
+    "..rrrrrd..",
+    "...rrrd...",
+    "....rd...."
+  ]
+}

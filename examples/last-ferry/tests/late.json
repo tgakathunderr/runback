@@ -1,0 +1,6 @@
+{
+  "note": "The ferry leaves on time without a van that never sets out.",
+  "scene": "main",
+  "seed": 1,
+  "steps": [{"play": "wait:2760", "until": "w.outcome", "expect": ["w.outcome === 'lose'", "w.vars.hint === '@late'"]}, {"play": "wait:300", "expect": "w.get('ferry').pos[2] > 75"}]
+}

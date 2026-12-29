@@ -1,0 +1,61 @@
+{
+  "parts": [
+    {
+      "shape": "box",
+      "size": [0.12, 2.6, 0.12],
+      "pos": [0, 0, -0.8],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {
+      "shape": "box",
+      "size": [0.12, 2.6, 0.12],
+      "pos": [0, 0, -0.4],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {
+      "shape": "box",
+      "size": [0.12, 2.6, 0.12],
+      "pos": [0, 0, 0],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {
+      "shape": "box",
+      "size": [0.12, 2.6, 0.12],
+      "pos": [0, 0, 0.4],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {
+      "shape": "box",
+      "size": [0.12, 2.6, 0.12],
+      "pos": [0, 0, 0.8],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {"shape": "box", "size": [0.1, 0.12, 2], "pos": [0, -1, 0], "color": "#4b4f57", "metal": 1, "rough": 0.45},
+    {
+      "shape": "box",
+      "size": [0.1, 0.12, 2],
+      "pos": [0, -0.2, 0],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    },
+    {
+      "shape": "box",
+      "size": [0.1, 0.12, 2],
+      "pos": [0, 0.6, 0],
+      "color": "#4b4f57",
+      "metal": 1,
+      "rough": 0.45
+    }
+  ]
+}

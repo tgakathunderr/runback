@@ -1,0 +1,6 @@
+{
+  "tags": ["key", "pickup"],
+  "sprite": {"image": "key_2d", "size": [0.9, 0.45], "layer": 3},
+  "body": {"trigger": true, "shape": "sphere", "size": [0.7, 0.7, 1]},
+  "script": ["bob", {"use": "pickup", "count": "keys", "sound": "gem"}]
+}

@@ -1,0 +1,4 @@
+{
+  "ui": {"text": "{time}", "anchor": "top", "font": 34},
+  "script": {"use": "timer", "seconds": 60}
+}

@@ -1,0 +1,13 @@
+{
+  "mesh": "sword",
+  "attach": "hand_r",
+  "pos": [0, -0.06, 0.03],
+  "rot": [100, 0, 0],
+  "script": "sword",
+  "children": {
+    "tip": {
+      "pos": [0, 0.95, 0],
+      "trail": {"time": 0.12, "width": [0.3, 0], "colors": ["#ffffff", "#9fd0ff"], "opacity": 0.5}
+    }
+  }
+}

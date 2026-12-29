@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "mode": "3d",
+    "sky": {"top": "#3f78d8", "bottom": "#cfe6f7", "clouds": 0.4, "sun": true},
+    "ambient": 0.55,
+    "fog": {"color": "#cfe0ee", "near": 60, "far": 220},
+    "effects": {"bloom": 0.3, "ao": 0.6, "tone": "natural"}
+  },
+  "entities": {
+    "sun": {"light": {"kind": "sun", "color": "#fff3dc", "power": 2.4, "dir": [-0.5, -0.8, -0.45]}},
+    "ground": {
+      "mesh": {"size": [120, 1, 120], "tile": [40, 40], "rough": 0.95, "color": "#7fa85a", "texture": "grass_ground"},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "hero": {"prefab": "hero", "pos": [0, 0.9, 0]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 3.2, 7], "fov": 55}},
+    "tree_1": {"prefab": "oak", "pos": [6.5, 0, -11.258], "rot": [0, 0, 0]},
+    "tree_2": {"prefab": "oak", "pos": [2.12, 0, -14.849], "rot": [0, 77, 0]},
+    "tree_3": {"prefab": "oak", "pos": [0, 0, -17], "rot": [0, 154, 0]},
+    "tree_4": {"prefab": "oak", "pos": [-5.216, 0, -12.992], "rot": [0, 231, 0]},
+    "tree_5": {"prefab": "oak", "pos": [-8, 0, -13.856], "rot": [0, 308, 0]},
+    "rock": {"prefab": "rock", "pos": [4, 0, -4]}
+  }
+}

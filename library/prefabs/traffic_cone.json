@@ -1,0 +1,4 @@
+{
+  "mesh": "traffic_cone",
+  "body": {"shape": "cone", "size": [0.44, 0.76, 0.44], "offset": [0, 0.38, 0], "mass": 0.3}
+}

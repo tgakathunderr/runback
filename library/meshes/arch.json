@@ -1,0 +1,107 @@
+{
+  "parts": [
+    {
+      "size": [0.9, 1.9, 1],
+      "pos": [-1.55, 0.95, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.5, 1]
+    },
+    {
+      "size": [0.9, 1.9, 1],
+      "pos": [1.55, 0.95, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.5, 1]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [-1.467, 2.212, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, 78]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [-1.182, 2.823, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, 52]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [-0.658, 3.248, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, 26]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [0, 3.4, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, 0]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [0.658, 3.248, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, -26]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [1.182, 2.823, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, -52]
+    },
+    {
+      "size": [0.72, 0.8, 1],
+      "pos": [1.467, 2.212, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.4],
+      "rot": [0, 0, -78]
+    },
+    {
+      "size": [0.75, 1.5, 0.86],
+      "pos": [-1.62, 2.6, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.8]
+    },
+    {
+      "size": [0.75, 1.5, 0.86],
+      "pos": [1.62, 2.6, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [0.4, 0.8]
+    },
+    {
+      "size": [4, 0.5, 0.86],
+      "pos": [0, 3.35, 0],
+      "color": "#ffffff",
+      "texture": "stone",
+      "normal": "stone_bumps",
+      "tile": [2, 0.3]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "pattern": "cloth",
+  "colors": ["#ffffff", "#cfcac0"],
+  "cells": 24,
+  "size": 256
+}

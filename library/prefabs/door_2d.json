@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "door_2d", "size": [1.3, 1.82], "layer": 1},
+  "body": {"kind": "static", "shape": "box", "size": [0.6, 1.82, 1]},
+  "script": "gateway"
+}

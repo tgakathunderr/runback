@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "ember", "size": 0.75, "fps": 6, "layer": 3},
+  "body": {"trigger": true, "size": [0.7, 0.7, 1]},
+  "script": "ember"
+}

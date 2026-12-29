@@ -1,0 +1,17 @@
+{
+  "settings": {"mode": "2d", "sky": "#0a0d1c", "gravity": 0, "effects": {"bloom": 0.5}},
+  "entities": {
+    "ship": {"prefab": "ship_2d", "pos": [-6, 0]},
+    "rocks": {
+      "prefab": "spawner",
+      "pos": [10, 0],
+      "script": {"use": "spawner", "what": "asteroid", "every": 0.9, "most": 12, "area": [0, 8, 0]}
+    },
+    "cam": {"camera": {"ortho": 5}, "pos": [0, 0, 10]},
+    "bar": {"prefab": "health_bar"},
+    "clock": {
+      "prefab": "timer",
+      "script": {"use": "timer", "seconds": 45, "end": "win", "message": "You made it through!"}
+    }
+  }
+}

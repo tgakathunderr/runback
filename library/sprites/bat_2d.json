@@ -1,0 +1,25 @@
+{
+  "palette": {"k": "#1d1a26", "w": "#ffffff", "p": "#7a5aa8", "q": "#54407e", "r": "#ff6a5a"},
+  "frames": [
+    [
+      "......p..p......",
+      "q.....pppp.....q",
+      "qq...pppppp...qq",
+      "qqq.pprpprpp.qqq",
+      "qqqqppppppppqqqq",
+      ".q.qppppppppq.q.",
+      "....pppppppp....",
+      ".....p.pp.p....."
+    ],
+    [
+      "......p..p......",
+      "......pppp......",
+      ".....pppppp.....",
+      "....pprpprpp....",
+      "...qppppppppq...",
+      ".qqqppppppppqqq.",
+      "qqq.pppppppp.qqq",
+      "qq...p.pp.p...qq"
+    ]
+  ]
+}

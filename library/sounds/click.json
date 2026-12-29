@@ -1,0 +1,8 @@
+{
+  "wave": "square",
+  "freq": 620,
+  "to": 480,
+  "time": 0.04,
+  "decay": 2,
+  "volume": 0.2
+}

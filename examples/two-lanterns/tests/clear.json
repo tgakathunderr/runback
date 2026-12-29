@@ -1,0 +1,25 @@
+{
+  "note": "Both ring the bell. \"p2.\" is what the second person does.",
+  "scene": "abbey",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "right+p2.right:52 up+p2.right:26 p2.right:44",
+      "expect": ["w.get('gate1').state.up", "w.get('friend2').pos[0] > 11"]
+    },
+    {
+      "play": "p2.right+p2.down:26 p2.right:2 right+down:32 right:44",
+      "expect": ["w.get('friend1').pos[0] > 10.8"]
+    },
+    {
+      "play": "right:33 right+jump:40 p2.right:10 p2.right+p2.jump:46",
+      "expect": ["w.get('friend1').pos[0] > 16.4", "w.get('friend2').pos[0] > 16.4"]
+    },
+    {"play": "right+up:30 right:4 p2.right:50 wait:20", "expect": ["w.vars.opened === 1"]},
+    {
+      "play": "p2.right+p2.up:36 p2.right:60 right+down:36 right:110 p2.right:60",
+      "until": "w.outcome",
+      "expect": ["w.outcome === 'win'", "w.saved.best > 5 && w.saved.best < 20"]
+    }
+  ]
+}

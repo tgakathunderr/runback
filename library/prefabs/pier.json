@@ -1,0 +1,4 @@
+{
+  "mesh": "pier",
+  "body": {"kind": "static", "shape": "box", "size": [2.2, 0.2, 6], "offset": [0, 0.4, 0]}
+}

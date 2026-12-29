@@ -1,0 +1,8 @@
+{
+  "wave": "saw",
+  "notes": "A2 A2 C3+A3 A2 A2 A2 D3+A3 A2 A2 A2 D#3+A3 A2 E3+B3 D3 C3 B2 F2 F2 C3+A3 F2 F2 F2 D3+A3 F2 G2 G2 D3+B3 G2 G#2+B3 G#2 E3+D4 G#2",
+  "bpm": 230,
+  "decay": 1.6,
+  "volume": 0.16,
+  "loop": true
+}

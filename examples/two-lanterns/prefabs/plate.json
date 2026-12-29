@@ -1,0 +1,6 @@
+{
+  "mesh": {"size": [1.3, 0.12, 1.3], "color": "#c08a3e", "metal": 0.8, "rough": 0.35},
+  "body": {"trigger": true, "size": [1.2, 1, 1.2], "offset": [0, 0.4, 0]},
+  "script": "plate",
+  "children": {"sign": {"light": {"kind": "point", "color": "#ffb84d", "power": 0.5, "range": 3}, "pos": [0, 0.6, 0]}}
+}

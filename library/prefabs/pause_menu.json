@@ -1,0 +1,20 @@
+{
+  "script": "pause",
+  "ui": {
+    "kind": "panel",
+    "anchor": "center",
+    "stack": "column",
+    "gap": 12,
+    "menu": true,
+    "back": "#18202ae6",
+    "visible": false,
+    "order": 10
+  },
+  "children": {
+    "title": {"ui": {"text": "Paused", "font": 34}},
+    "resume": {"ui": {"kind": "button", "text": "Go on", "font": 22, "back": "#2f7f86", "size": [240, 46]}},
+    "again": {"ui": {"kind": "button", "text": "Start again", "font": 22, "back": "#3a4754", "size": [240, 46]}},
+    "volume": {"ui": {"kind": "slider", "text": "Sound", "value": "saved.volume", "step": 0.1}},
+    "music": {"ui": {"kind": "slider", "text": "Music", "value": "saved.music", "step": 0.1}}
+  }
+}

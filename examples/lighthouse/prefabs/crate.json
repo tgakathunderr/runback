@@ -1,0 +1,5 @@
+{
+  "mesh": {"size": 0.95, "color": "#c89058", "texture": "planks"},
+  "body": {"mass": 2, "friction": 0.5},
+  "tags": ["heavy"]
+}

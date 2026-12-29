@@ -1,0 +1,46 @@
+{
+  "parts": [
+    {
+      "shape": "sphere",
+      "sides": 18,
+      "size": [1, 0.8, 1],
+      "pos": [0, 0, 0],
+      "color": "#6fcf4f",
+      "rough": 0.12,
+      "opacity": 0.86
+    },
+    {"shape": "sphere", "sides": 12, "size": [0.5, 0.36, 0.5], "pos": [0, -0.08, 0], "color": "#3f8f34"},
+    {
+      "shape": "sphere",
+      "sides": 12,
+      "size": [0.18, 0.22, 0.12],
+      "pos": [-0.17, 0.12, 0.4],
+      "color": "#ffffff",
+      "rough": 0.2
+    },
+    {
+      "shape": "sphere",
+      "sides": 10,
+      "size": [0.09, 0.12, 0.06],
+      "pos": [-0.17, 0.11, 0.455],
+      "color": "#16241a",
+      "rough": 0.2
+    },
+    {
+      "shape": "sphere",
+      "sides": 12,
+      "size": [0.18, 0.22, 0.12],
+      "pos": [0.17, 0.12, 0.4],
+      "color": "#ffffff",
+      "rough": 0.2
+    },
+    {
+      "shape": "sphere",
+      "sides": 10,
+      "size": [0.09, 0.12, 0.06],
+      "pos": [0.17, 0.11, 0.455],
+      "color": "#16241a",
+      "rough": 0.2
+    }
+  ]
+}

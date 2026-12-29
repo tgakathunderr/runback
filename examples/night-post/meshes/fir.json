@@ -1,0 +1,11 @@
+{
+  "parts": [
+    {"shape": "cylinder", "size": [0.34, 1.4, 0.34], "pos": [0, 0.6, 0], "color": "#4a3526"},
+    {"shape": "cone", "size": [2.7, 1.7, 2.7], "pos": [0, 1.55, 0], "color": "#1f3d33"},
+    {"shape": "cone", "size": [2.16, 1.36, 2.16], "pos": [0, 1.77, 0], "color": "#dfe9f7"},
+    {"shape": "cone", "size": [2.1, 1.6, 2.1], "pos": [0, 2.6, 0], "color": "#1f3d33"},
+    {"shape": "cone", "size": [1.68, 1.28, 1.68], "pos": [0, 2.81, 0], "color": "#dfe9f7"},
+    {"shape": "cone", "size": [1.45, 1.5, 1.45], "pos": [0, 3.55, 0], "color": "#1f3d33"},
+    {"shape": "cone", "size": [1.16, 1.2, 1.16], "pos": [0, 3.74, 0], "color": "#dfe9f7"}
+  ]
+}

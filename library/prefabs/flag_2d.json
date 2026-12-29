@@ -1,0 +1,6 @@
+{
+  "tags": ["goal"],
+  "sprite": {"image": "flag_2d", "size": [1.5, 1.8], "fps": 4, "layer": 1},
+  "body": {"trigger": true, "shape": "box", "size": [0.8, 1.8, 1]},
+  "script": "goal"
+}

@@ -1,0 +1,9 @@
+{
+  "wave": "triangle",
+  "freq": 180,
+  "to": 720,
+  "time": 0.32,
+  "vibrato": 14,
+  "decay": 1.2,
+  "volume": 0.5
+}

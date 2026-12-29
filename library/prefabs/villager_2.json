@@ -1,0 +1,6 @@
+{
+  "prefab": "villager",
+  "mesh": "villager_2",
+  "character": {"height": 1.62},
+  "script": ["wander", {"use": "talk", "lines": ["Good day!", "Have you seen my dog?"]}]
+}

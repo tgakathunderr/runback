@@ -1,0 +1,6 @@
+{
+  "wave": "square",
+  "freq": 220,
+  "to": 55,
+  "time": 0.5
+}

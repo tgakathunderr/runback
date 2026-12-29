@@ -1,0 +1,8 @@
+{
+  "wave": "square",
+  "notes": "C3+C5:.5 E5:.5 G3+G5 C3+E5:.5 C5:.5 G3+E5 F3+A5:.5 G5:.5 C4+F5 F3+A4:.5 C5:.5 C4+F5 G3+B4:.5 D5:.5 D4+G5 G3+D5:.5 B4:.5 D4+G4 C3+C5 G3+E5:.5 D5:.5 C3+C5 G3",
+  "bpm": 184,
+  "decay": 1.4,
+  "volume": 0.13,
+  "loop": true
+}

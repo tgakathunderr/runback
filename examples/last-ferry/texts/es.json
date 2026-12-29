@@ -1,0 +1,10 @@
+{
+  "parcels": {"by": "left", "one": "Queda 1 paquete", "other": "Quedan {left} paquetes"},
+  "clock": {"by": "time", "one": "El ferri sale en 1 segundo", "other": "El ferri sale en {time} segundos"},
+  "hint.farms": "Sigue la flecha y pasa por las puertas",
+  "hint.ferry": "Todo entregado. ¡Ahora al ferri!",
+  "hint.wet": "¡Demasiado hondo! Vuelta al camino",
+  "hint.more": "Las granjas aún esperan sus paquetes",
+  "won": "A bordo, {time} s antes de la salida",
+  "late": "El ferri se ha ido sin ti"
+}

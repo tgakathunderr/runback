@@ -1,0 +1,21 @@
+{
+  "particles": {
+    "rate": 30,
+    "life": 0.7,
+    "speed": 1.9,
+    "spread": 0.18,
+    "area": [0.34, 0.1, 0.34],
+    "size": [0.42, 0.04],
+    "colors": ["#ffc861", "#e2461c"],
+    "glow": 3
+  },
+  "sound": {"play": "fire", "loop": true, "range": 10, "volume": 0.6},
+  "children": {
+    "light": {
+      "light": {"kind": "point", "color": "#ff9a4a", "power": 1.6, "range": 9},
+      "pos": [0, 0.6, 0],
+      "script": "flicker"
+    },
+    "smoke": {"prefab": "smoke", "pos": [0, 0.9, 0], "particles": {"rate": 5}}
+  }
+}

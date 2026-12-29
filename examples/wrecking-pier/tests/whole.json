@@ -1,0 +1,10 @@
+{
+  "scene": "title",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "press(start) wait:39 right+up:2 left+cut:8 down:24 right:4 cut:40 up:14 cut:40 right+cut:20 right+down:8 up+cut:14 cut:4 right+down:14 right+up:14 right+down:14 wait:14 down:8 right+down:40 right+cut:12 left:24 cut:4 right+down:40 right+up:24 right+down:21",
+      "expect": ["w.outcome === 'win'"]
+    }
+  ]
+}

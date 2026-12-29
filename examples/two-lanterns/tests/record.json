@@ -1,0 +1,18 @@
+{
+  "note": "Someone who has been here before keeps their best time when this visit is slower.",
+  "scene": "abbey",
+  "seed": 1,
+  "saved": {"best": 3},
+  "steps": [
+    {"play": "wait", "expect": "w.vars.best === 'Best 0:03'"},
+    {"play": "right+p2.right:52 up+p2.right:26 p2.right:44"},
+    {"play": "p2.right+p2.down:26 p2.right:2 right+down:32 right:44"},
+    {"play": "right:33 right+jump:40 p2.right:10 p2.right+p2.jump:46"},
+    {"play": "right+up:30 right:4 p2.right:50 wait:20"},
+    {
+      "play": "p2.right+p2.up:36 p2.right:60 right+down:36 right:110 p2.right:60",
+      "until": "w.outcome",
+      "expect": "w.saved.best === 3"
+    }
+  ]
+}

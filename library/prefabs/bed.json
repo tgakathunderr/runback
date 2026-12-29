@@ -1,0 +1,4 @@
+{
+  "mesh": "bed",
+  "body": {"kind": "static", "shape": "box", "size": [1.14, 0.6, 2.15], "offset": [0, 0.3, 0]}
+}

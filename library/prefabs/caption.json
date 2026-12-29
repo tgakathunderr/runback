@@ -1,0 +1,12 @@
+{
+  "ui": {
+    "text": "Find the key!",
+    "anchor": "bottom",
+    "offset": [0, 40],
+    "font": 24,
+    "back": "#18202ae6",
+    "visible": false,
+    "order": 5
+  },
+  "script": "caption"
+}

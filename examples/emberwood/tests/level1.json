@@ -1,0 +1,10 @@
+{
+  "scene": "level1",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "right:8 right+jump:24 right:8 wait:4 left:4 right+jump:28 wait:8 right:8 jump:18 wait:4 left:14 right:48 right+jump:40 left+jump:4 right:14 right+jump:40 left+jump:24 jump:14 right:12 left+jump:4 right:4 jump:24 wait:24 right+jump:40 wait:40 jump:8 right:4 right+jump:24 wait:24 right+jump:24 right:40 jump:24 wait:24 jump:24 right:24 right+jump:4 left+jump:8 right:24 right+jump:22 left:40 jump:4 right:4 right+jump:23",
+      "expect": ["w.scene === 'level2'"]
+    }
+  ]
+}

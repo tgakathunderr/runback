@@ -1,0 +1,6 @@
+{
+  "pattern": "grass",
+  "colors": ["#4c6a48", "#24382b"],
+  "size": 256,
+  "cells": 6
+}

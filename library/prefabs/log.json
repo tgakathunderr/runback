@@ -1,0 +1,5 @@
+{
+  "mesh": "log",
+  "pos": [0, 0.25, 0],
+  "body": {"shape": "cylinder", "size": [0.5, 2.4, 0.5], "mass": 0.7}
+}

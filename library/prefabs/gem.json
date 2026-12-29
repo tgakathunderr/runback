@@ -1,0 +1,9 @@
+{
+  "tags": ["gem", "pickup"],
+  "body": {"trigger": true, "shape": "sphere", "size": [1, 1, 1], "offset": [0, 0.7, 0]},
+  "script": {"use": "pickup", "count": "gems", "sound": "gem"},
+  "children": {
+    "look": {"mesh": "gem", "pos": [0, 0.7, 0], "scale": [1.1, 1.1, 1.1], "script": "bob"},
+    "light": {"light": {"kind": "point", "color": "#6ff0e0", "power": 0.6, "range": 3}, "pos": [0, 0.9, 0]}
+  }
+}

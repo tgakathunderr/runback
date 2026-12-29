@@ -1,0 +1,4 @@
+{
+  "mesh": "well",
+  "body": {"kind": "static", "shape": "cylinder", "size": [1.7, 0.86, 1.7], "offset": [0, 0.43, 0]}
+}

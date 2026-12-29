@@ -1,0 +1,15 @@
+{
+  "particles": {
+    "rate": 420,
+    "life": 0.9,
+    "speed": 17,
+    "dir": [0.08, -1, 0],
+    "spread": 0.01,
+    "area": [26, 1, 26],
+    "size": [0.045, 0.04],
+    "colors": ["#c8dcec", "#8fb0c8"],
+    "glow": 0.25
+  },
+  "script": "with_camera",
+  "sound": {"play": "rain", "loop": true}
+}

@@ -1,0 +1,10 @@
+{
+  "parcels": {"by": "left", "one": "Encore {left} colis", "other": "Encore {left} colis"},
+  "clock": {"by": "time", "one": "Le bac part dans {time} seconde", "other": "Le bac part dans {time} secondes"},
+  "hint.farms": "Suis la flèche et passe sous les portiques",
+  "hint.ferry": "Tout est livré. Vite, au bac !",
+  "hint.wet": "Trop profond ! Retour sur la route",
+  "hint.more": "Les fermes attendent encore leurs colis",
+  "won": "À bord, {time} s avant le départ",
+  "late": "Le bac est parti sans toi"
+}

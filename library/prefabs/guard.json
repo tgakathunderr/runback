@@ -1,0 +1,16 @@
+{
+  "tags": ["enemy"],
+  "mesh": "guard",
+  "character": {"radius": 0.32, "height": 1.85, "control": "script", "speed": 4.6},
+  "animator": {
+    "rules": [
+      {"when": "swimming", "play": "swim"},
+      {"when": "!grounded && vy > 0", "play": "jump"},
+      {"when": "!grounded", "play": "fall"},
+      {"when": "speed > 3", "play": "run"},
+      {"when": "speed > 0.2", "play": "walk"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "script": ["guard", {"use": "health", "max": 3}]
+}

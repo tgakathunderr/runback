@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "plank", "size": [1, 0.35]},
+  "body": {"kind": "static", "size": [1, 0.3, 1]},
+  "tags": ["oneway"]
+}

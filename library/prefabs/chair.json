@@ -1,0 +1,4 @@
+{
+  "mesh": "chair",
+  "body": {"shape": "parts", "mass": 0.6, "friction": 0.8}
+}

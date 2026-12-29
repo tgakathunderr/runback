@@ -1,0 +1,4 @@
+{
+  "ui": {"text": "Coins {coins}", "anchor": "top-right", "font": 24, "color": "#ffe08a"},
+  "script": {"use": "counter", "count": "coins"}
+}

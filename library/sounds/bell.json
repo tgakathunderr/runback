@@ -1,0 +1,7 @@
+{
+  "wave": "sine",
+  "freq": 440,
+  "time": 2.4,
+  "decay": 3,
+  "volume": 0.6
+}

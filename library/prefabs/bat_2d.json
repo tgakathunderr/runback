@@ -1,0 +1,6 @@
+{
+  "tags": ["enemy"],
+  "sprite": {"image": "bat_2d", "size": [1.3, 0.65], "fps": 8, "layer": 4},
+  "body": {"trigger": true, "shape": "box", "size": [0.9, 0.5, 1]},
+  "script": ["flyer", {"use": "health", "max": 1}]
+}

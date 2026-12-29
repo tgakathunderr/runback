@@ -1,0 +1,16 @@
+{
+  "tags": ["player"],
+  "mesh": "hero",
+  "character": {"speed": 6, "jump": 1.6, "radius": 0.32, "height": 1.75},
+  "animator": {
+    "rules": [
+      {"when": "swimming", "play": "swim"},
+      {"when": "!grounded && vy > 0", "play": "jump"},
+      {"when": "!grounded", "play": "fall"},
+      {"when": "speed > 3", "play": "run"},
+      {"when": "speed > 0.2", "play": "walk"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "script": {"use": "health", "max": 5, "show": "health", "end": "back"}
+}

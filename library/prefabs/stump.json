@@ -1,0 +1,4 @@
+{
+  "mesh": "stump",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.64, 0.72, 0.64], "offset": [0, 0.36, 0]}
+}

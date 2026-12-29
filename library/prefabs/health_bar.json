@@ -1,0 +1,12 @@
+{
+  "ui": {
+    "kind": "bar",
+    "anchor": "top-left",
+    "offset": [16, 16],
+    "size": [180, 20],
+    "value": "health",
+    "max": "health_max",
+    "color": "#e8384f",
+    "back": "#2a1a22"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scene": "yard",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "wait right+cut:8 left:40 up+cut:40 right+up:8 left+up:2 right:40 up:14 right+down:8 right+cut:14 right:14 left+cut:8 left+up:15",
+      "expect": ["w.outcome === 'win'"]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "mesh": {"shape": "cylinder", "size": [0.08, 1, 0.08], "color": "#20282a"},
+  "script": "cable"
+}

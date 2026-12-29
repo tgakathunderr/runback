@@ -1,0 +1,15 @@
+{
+  "life": 0.9,
+  "particles": {
+    "burst": 30,
+    "life": 0.72,
+    "speed": 5,
+    "spread": 0.45,
+    "area": [0.5, 0, 0.5],
+    "gravity": [0, -12, 0],
+    "size": [0.16, 0.04],
+    "colors": ["#eafcff", "#7cc6d8"],
+    "glow": 0.4
+  },
+  "sound": {"play": "splash"}
+}

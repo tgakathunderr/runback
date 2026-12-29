@@ -1,0 +1,7 @@
+{
+  "mesh": "farm",
+  "body": {"kind": "static", "shape": "box", "size": [6, 4, 4.4], "offset": [0, 2, 0]},
+  "children": {
+    "smoke": {"pos": [1.9, 5.5, -0.7], "particles": {"rate": 5, "life": 4, "speed": 0.9, "spread": 0.12, "gravity": [0.25, 0, 0], "size": [0.35, 1.4], "colors": ["#f3ece2", "#d8d8dc"], "glow": 0.3}}
+  }
+}

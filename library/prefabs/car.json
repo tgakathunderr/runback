@@ -1,0 +1,14 @@
+{
+  "tags": ["car", "player"],
+  "body": {"mass": 3, "shape": "box", "size": [1.7, 0.75, 3.9], "offset": [0, 0.12, 0], "friction": 0.3},
+  "car": {"speed": 20, "accel": 9, "steer": 34},
+  "script": "motor",
+  "children": {
+    "fl": {"prefab": "tyre", "pos": [0.82, -0.34, 1.25]},
+    "fr": {"prefab": "tyre", "pos": [-0.82, -0.34, 1.25]},
+    "rl": {"prefab": "tyre", "pos": [0.82, -0.34, -1.25]},
+    "rr": {"prefab": "tyre", "pos": [-0.82, -0.34, -1.25]},
+    "motor": {"sound": {"play": "motor", "loop": true, "volume": 0.5, "range": 40}}
+  },
+  "mesh": "car"
+}

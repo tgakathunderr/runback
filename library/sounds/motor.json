@@ -1,0 +1,9 @@
+{
+  "wave": "saw",
+  "freq": 64,
+  "time": 0.5,
+  "decay": 0,
+  "vibrato": 6,
+  "volume": 0.2,
+  "loop": true
+}

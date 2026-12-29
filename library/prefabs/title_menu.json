@@ -1,0 +1,10 @@
+{
+  "ui": {"kind": "panel", "anchor": "center", "stack": "column", "gap": 16, "menu": true, "back": ""},
+  "script": {"use": "title", "opens": "main"},
+  "children": {
+    "name": {"ui": {"text": "My game", "font": 60, "color": "#ffc857"}},
+    "hint": {"ui": {"text": "Arrows to walk, space to jump", "font": 18, "color": "#cfd8e0"}},
+    "begin": {"ui": {"kind": "button", "text": "Start", "font": 22, "back": "#2f7f86", "size": [240, 46]}},
+    "volume": {"ui": {"kind": "slider", "text": "Volume", "value": "saved.volume", "step": 0.1, "size": [240, 40]}}
+  }
+}

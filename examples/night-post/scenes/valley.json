@@ -1,0 +1,89 @@
+{
+  "note": "A square kilometre in 25 by 25 squares. Only those near the courier exist at any moment. Fires and windows have no lamps: their own glow lights the snow around them, passed on from surface to surface.",
+  "settings": {
+    "sky": {"top": "#050a1f", "bottom": "#2b3a66", "stars": 0.95},
+    "ambient": 0.2,
+    "bounce": 1.4,
+    "fog": {"color": "#18223f", "near": 24, "far": 57},
+    "effects": {"bloom": 0.7, "ao": 0.7, "exposure": 1.5, "tone": "film", "vignette": 0.35},
+    "killY": -20
+  },
+  "vars": {"letters": 3, "warmth": 1, "hint": ""},
+  "entities": {
+    "moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45], "color": "#8fb0ff", "power": 0.2}},
+    "hero": {"prefab": "courier", "pos": [0, 0.95, 3]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 6.4, 12.4], "fov": 46, "smooth": 5}},
+    "mail": {"script": {"use": "mail", "homes": ["valley_13_10", "valley_16_11", "valley_14_13"]}},
+    "music": {"sound": {"play": "theme", "loop": true, "volume": 0.5}},
+    "wind": {"sound": {"play": "wind", "loop": true, "volume": 0.5}},
+    "letters": {"ui": {"text": "Letters {letters}", "font": 24, "offset": [20, 16]}},
+    "warm_label": {"ui": {"text": "Warmth", "font": 14, "color": "#ffcf8a", "offset": [20, 52]}},
+    "warm_bar": {
+      "ui": {
+        "kind": "bar",
+        "value": "warmth",
+        "max": 1,
+        "color": "#ff9d3c",
+        "back": "#0c1224",
+        "size": [150, 10],
+        "offset": [80, 55]
+      }
+    },
+    "hint": {"ui": {"text": "{hint}", "anchor": "bottom", "font": 19, "back": "#0c1224", "offset": [0, 22]}},
+    "menu": {
+      "script": "pause",
+      "ui": {"kind": "panel", "anchor": "center", "stack": "column", "menu": true, "gap": 6, "back": "#0c1224", "order": 10, "visible": false},
+      "children": {
+        "title": {"ui": {"text": "The mail can wait", "font": 28, "color": "#ffcf8a"}},
+        "resume": {"ui": {"kind": "button", "text": "Walk on", "back": "#24325c"}},
+        "volume": {"ui": {"kind": "slider", "text": "Volume", "value": "saved.volume", "step": 0.1, "back": "#17203f", "accent": "#ff9d3c"}},
+        "music": {"ui": {"kind": "slider", "text": "Music", "value": "saved.music", "step": 0.1, "back": "#17203f", "accent": "#ff9d3c"}},
+        "again": {"ui": {"kind": "button", "text": "Start over", "back": "#24325c"}}
+      }
+    }
+  },
+  "areas": {
+    "valley": {
+      "pos": [-500, 0, -500],
+      "tile": 40,
+      "reach": 60,
+      "legend": {
+        "M": "mountain",
+        ".": "field",
+        "w": "grove",
+        "W": "forest",
+        "~": "lake",
+        "c": "camp",
+        "h": "house",
+        "p": "post_office"
+      },
+      "map": [
+        "MMMMMMMMMMMMMMMMMMMMMMMMM",
+        "MWWw.wwwWw...wwwWw.wWWWwM",
+        "MWWw..www....wWWWwwWwWWwM",
+        "MWww...www...wWWWw.wwWw.M",
+        "Mww....wWww.wWWWww..www.M",
+        "Mw....wWWWw.wwWWw...cww.M",
+        "Mww...WcWWww.WWw..~..wWWM",
+        "MWw..WWWWww..www.~~~wWWWM",
+        "MWWwwwWWWw...wwww~~~wWWWM",
+        "MWWWw.www...cwwWw~~~WWWWM",
+        "MWWw..wwww...hWWWW~wwWw.M",
+        "Mww....wwww.wWcWhw..wWwwM",
+        "Mw.....wWwwwpwWWw....wwwM",
+        "Mww...~~~~~wwWhWw....wWwM",
+        "MWw..w~~~~~..wWww....WwWM",
+        "MWwwww~~~~~..www....wWWWM",
+        "MWWwwWwWW.....ww....WWWWM",
+        "MWWWwwwWw.....wwwwwcWWWwM",
+        "MWWw..c.w....wWWWwwwwWW.M",
+        "Mww.....ww..w~~~~~...ww.M",
+        "Mww....wWWww~~~~~~~.w..wM",
+        "Mw....wWWWwww~~~~~...wW.M",
+        "Mw..wwwWWWw..wWww....wWWM",
+        "MWwwwwWWWww...www..wwWWWM",
+        "MMMMMMMMMMMMMMMMMMMMMMMMM"
+      ]
+    }
+  }
+}

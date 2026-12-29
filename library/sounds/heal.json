@@ -1,0 +1,9 @@
+{
+  "wave": "sine",
+  "freq": 523,
+  "steps": [1, 1.25, 1.5, 2],
+  "time": 0.6,
+  "attack": 0.02,
+  "decay": 1.2,
+  "volume": 0.4
+}

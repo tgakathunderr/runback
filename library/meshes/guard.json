@@ -1,0 +1,11 @@
+{
+  "figure": {
+    "height": 1.85,
+    "build": 1.2,
+    "skin": "#a86f4c",
+    "hair": "#1c1614",
+    "shirt": "#8e2f2f",
+    "sleeves": "#8e2f2f",
+    "trousers": "#2b2b33"
+  }
+}

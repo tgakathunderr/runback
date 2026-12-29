@@ -1,0 +1,14 @@
+{
+  "mesh": {"shape": "tower"},
+  "body": {"kind": "static", "shape": "cylinder", "size": [1.6, 6, 1.6], "offset": [0, 3, 0]},
+  "script": "lamp",
+  "children": {
+    "zone": {"body": {"trigger": true, "size": [3.6, 2, 3.6]}, "pos": [0, 1, 0], "script": "zone"},
+    "lamp": {"mesh": {"shape": "sphere", "size": 0.8, "color": "#fff0c0"}, "pos": [0, 5.3, 0]},
+    "beam": {
+      "light": {"kind": "spot", "color": "#ffe9b0", "power": 0, "range": 26, "angle": 16, "dir": [1, -0.32, 0]},
+      "pos": [0, 5.3, 0],
+      "mover": {"spin": [0, 60, 0]}
+    }
+  }
+}

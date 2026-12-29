@@ -1,0 +1,5 @@
+{
+  "tags": ["target"],
+  "mesh": "target",
+  "body": {"kind": "static", "shape": "box", "size": [1.1, 1.9, 0.3], "offset": [0, 0.95, 0]}
+}

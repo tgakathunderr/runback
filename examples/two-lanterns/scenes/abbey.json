@@ -1,0 +1,101 @@
+{
+  "note": "The abbey runs along x. The first gate is held open by a plate on either side of it, the second needs both people at once.",
+  "settings": {
+    "sky": {"top": "#060a1c", "bottom": "#24304f", "stars": 0.9},
+    "ambient": 0.16,
+    "fog": {"color": "#1a2440", "near": 22, "far": 60},
+    "effects": {"bloom": 0.8, "ao": 0.8, "exposure": 1.25, "tone": "film", "vignette": 0.35},
+    "killY": -20
+  },
+  "vars": {
+    "hint": "A gate stays open only while someone stands on its plate",
+    "clock": "0:00",
+    "best": "",
+    "opened": 0
+  },
+  "entities": {
+    "moon": {"light": {"kind": "sun", "dir": [0.45, -1, -0.55], "color": "#8fb0ff", "power": 0.75}},
+    "lawn": {"mesh": {"size": [90, 1, 60], "texture": "turf", "tile": [30, 20], "rough": 0.95}, "pos": [17, -1.6, 5]},
+    "west": {
+      "mesh": {"size": [14, 1, 10], "texture": "flags", "normal": "flags_bumps", "tile": [7, 5], "rough": 0.55},
+      "body": "static",
+      "pos": [7, -0.5, 5]
+    },
+    "east": {
+      "mesh": {"size": [17.6, 1, 10], "texture": "flags", "normal": "flags_bumps", "tile": [8.8, 5], "rough": 0.55},
+      "body": "static",
+      "pos": [25.2, -0.5, 5]
+    },
+    "water": {
+      "mesh": {"size": [2.4, 0.1, 10], "color": "#163b4d", "rough": 0.05, "metal": 0.4},
+      "pos": [15.2, -0.9, 5]
+    },
+    "walls": {
+      "tilemap": {
+        "plane": "xz",
+        "rows": [
+          "##################################",
+          "#.........#............#.........#",
+          "#.........#............#.........#",
+          "#.........#............#.........#",
+          "#................................#",
+          "#................................#",
+          "#.........-............-.........#",
+          "#.........-............-.........#",
+          "#.........-............-.........#",
+          "=================================="
+        ],
+        "legend": {
+          "#": {"color": "#a9a49b", "height": 2.7, "sprite": "ashlar"},
+          "-": {"color": "#a9a49b", "height": 1.7, "sprite": "ashlar"},
+          "=": {"color": "#a9a49b", "height": 0.45, "sprite": "ashlar"}
+        },
+        "depth": 2.7
+      },
+      "pos": [0, 0, 0]
+    },
+    "fence": {"body": {"kind": "static", "shape": "box", "size": [34, 5, 0.4]}, "pos": [17, 2.5, 9.2]},
+    "gate1": {"prefab": "gate", "pos": [10.5, 1.3, 5]},
+    "gate2": {"prefab": "gate", "pos": [23.5, 1.3, 5], "script": {"use": "gate", "needs": 2, "stays": true}},
+    "plate1": {"prefab": "plate", "pos": [6.5, 0.03, 2.6], "script": {"use": "plate", "opens": "gate1"}},
+    "plate2": {"prefab": "plate", "pos": [12.4, 0.03, 7.4], "script": {"use": "plate", "opens": "gate1"}},
+    "plate3": {"prefab": "plate", "pos": [19, 0.03, 2.4], "script": {"use": "plate", "opens": "gate2"}},
+    "plate4": {"prefab": "plate", "pos": [20.5, 0.03, 7.6], "script": {"use": "plate", "opens": "gate2"}},
+    "torch1": {"prefab": "torch", "pos": [3.5, 1.5, 1.12]},
+    "torch2": {"prefab": "torch", "pos": [13, 1.5, 1.12]},
+    "torch3": {"prefab": "torch", "pos": [21.5, 1.5, 1.12]},
+    "torch4": {"prefab": "torch", "pos": [25.6, 1.5, 1.12]},
+    "torch5": {"prefab": "torch", "pos": [31, 1.5, 1.12]},
+    "frame": {"mesh": {"shape": "frame"}, "pos": [29, 0, 4]},
+    "bell": {
+      "mesh": {"shape": "bell", "color": "#d9a441", "metal": 1, "rough": 0.28},
+      "pos": [29, 1.4, 4],
+      "script": "bell"
+    },
+    "ring": {
+      "mesh": {
+        "shape": "cylinder",
+        "size": [4.4, 0.04, 4.4],
+        "color": "#d9a441",
+        "opacity": 0.25,
+        "glow": 0.4,
+        "shadow": false
+      },
+      "body": {"trigger": true, "shape": "cylinder", "size": [4.4, 2, 4.4], "offset": [0, 1, 0]},
+      "pos": [29, 0.03, 5],
+      "script": "ring"
+    },
+    "yew1": {"prefab": "yew", "pos": [-3, -1.1, -4]},
+    "yew2": {"prefab": "yew", "pos": [7, -1.1, -3.4], "scale": 1.4},
+    "yew3": {"prefab": "yew", "pos": [18, -1.1, -4.6], "scale": 1.7},
+    "yew4": {"prefab": "yew", "pos": [27, -1.1, -3.6], "scale": 1.2},
+    "yew5": {"prefab": "yew", "pos": [36.5, -1.1, 0], "scale": 1.6},
+    "middle": {"pos": [3, 0.8, 5.1], "script": "middle"},
+    "cam": {"camera": {"follow": "middle", "offset": [0, 8, 8.2], "fov": 42, "smooth": 5}},
+    "music": {"sound": {"play": "theme", "loop": true, "volume": 0.5}},
+    "night": {"script": "night"},
+    "clock": {"ui": {"text": "{clock}", "font": 26, "offset": [20, 16]}},
+    "best": {"ui": {"text": "{best}", "font": 15, "color": "#e5c58a", "offset": [20, 50]}},
+    "hint": {"ui": {"text": "{hint}", "anchor": "bottom", "font": 19, "back": "#0c1224", "offset": [0, 22]}}
+  }
+}

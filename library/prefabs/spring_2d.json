@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "spring_2d", "size": [1, 0.66], "layer": 2},
+  "body": {"trigger": true, "shape": "box", "size": [0.9, 0.6, 1]},
+  "script": {"use": "launch", "power": 17}
+}

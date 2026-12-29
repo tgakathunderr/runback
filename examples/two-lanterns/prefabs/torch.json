@@ -1,0 +1,20 @@
+{
+  "mesh": {"shape": "cylinder", "size": [0.12, 0.7, 0.12], "color": "#5c3d27"},
+  "sound": {"play": "fire", "loop": true, "range": 7, "volume": 0.8},
+  "script": "torch",
+  "children": {
+    "fire": {
+      "pos": [0, 0.45, 0],
+      "particles": {
+        "rate": 26,
+        "life": 0.55,
+        "speed": 1.1,
+        "spread": 0.25,
+        "size": [0.26, 0.03],
+        "colors": ["#ffd27a", "#e2461c"],
+        "glow": 3
+      }
+    },
+    "light": {"pos": [0, 0.7, 0.35], "light": {"kind": "point", "color": "#ff9a4a", "power": 2.4, "range": 8.5}}
+  }
+}

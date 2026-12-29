@@ -1,0 +1,28 @@
+{
+  "tags": ["player"],
+  "sprite": {"image": "keeper", "size": [1, 1.2], "layer": 5},
+  "character": {"radius": 0.38, "height": 1.15, "speed": 6, "jump": 2.4, "jumps": 1},
+  "animator": {
+    "fade": 0,
+    "rules": [
+      {"when": "!grounded", "play": "leap"},
+      {"when": "speed > 0.5", "play": "run"},
+      {"when": "true", "play": "idle"}
+    ]
+  },
+  "script": "hero",
+  "children": {
+    "glow": {
+      "particles": {
+        "rate": 14,
+        "life": 0.7,
+        "speed": 0.9,
+        "spread": 0.5,
+        "size": [0.13, 0],
+        "colors": ["#ffd08a", "#f2602c"],
+        "area": [0.2, 0.1, 0]
+      },
+      "pos": [0.32, 0.05, 0.1]
+    }
+  }
+}

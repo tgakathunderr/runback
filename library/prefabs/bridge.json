@@ -1,0 +1,4 @@
+{
+  "mesh": "bridge",
+  "body": {"kind": "static", "shape": "parts"}
+}

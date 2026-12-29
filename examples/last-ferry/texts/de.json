@@ -1,0 +1,10 @@
+{
+  "parcels": {"by": "left", "one": "Noch 1 Paket", "other": "Noch {left} Pakete"},
+  "clock": {"by": "time", "one": "Die Fähre legt in 1 Sekunde ab", "other": "Die Fähre legt in {time} Sekunden ab"},
+  "hint.farms": "Folge dem Pfeil und fahre durch die Tore",
+  "hint.ferry": "Alles ausgeliefert. Jetzt zur Fähre!",
+  "hint.wet": "Zu tief! Zurück auf die Straße",
+  "hint.more": "Die Höfe warten noch auf ihre Pakete",
+  "won": "An Bord, {time} s vor der Abfahrt",
+  "late": "Die Fähre ist ohne dich gefahren"
+}

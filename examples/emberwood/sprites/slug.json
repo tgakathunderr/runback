@@ -1,0 +1,7 @@
+{
+  "palette": {"p": "#9bbf6a", "q": "#5f8a4c", "k": "#1a1420", "s": "#d8e8a8"},
+  "frames": [
+    ["........k..k", "........p..p", "...qqqq.pppp", ".qqppppqpkpp", "qppppppppppp", "ssssssssssss"],
+    ["........k..k", "........p..p", "..qqqqq.pppp", ".qppppppppkp", "qqpppppppppp", ".sssssssssss"]
+  ]
+}

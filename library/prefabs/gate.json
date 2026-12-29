@@ -1,0 +1,9 @@
+{
+  "script": "lift",
+  "children": {
+    "bars": {
+      "mesh": "gate_bars",
+      "body": {"kind": "kinematic", "shape": "box", "size": [2.6, 2.6, 0.12], "offset": [0, 1.3, 0]}
+    }
+  }
+}

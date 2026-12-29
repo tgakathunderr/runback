@@ -1,0 +1,13 @@
+{
+  "mesh": {
+    "shape": "grass_blades",
+    "color": "#93c052",
+    "rough": 0.9,
+    "shadow": false,
+    "paint": {
+      "color": "c * mix(0.6, 1.7, y * 2) * mix(0.8, 1.15, noise(wx * 0.3, wz * 0.3))",
+      "move": "vec(0.1, 0, 0.04000000000000001) * y * y * 4 * (sin(t * 2 + wx * 0.7 + wz * 0.4) + 0.4 * sin(t * 5.3 + wx * 2))"
+    }
+  },
+  "scatter": {"count": 2500, "area": [36, 12, 36], "steep": 35, "patches": 0.3, "far": 45}
+}

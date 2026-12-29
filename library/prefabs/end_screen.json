@@ -1,0 +1,17 @@
+{
+  "script": "ending",
+  "ui": {
+    "kind": "panel",
+    "anchor": "center",
+    "stack": "column",
+    "gap": 12,
+    "menu": true,
+    "back": "#18202ae6",
+    "visible": false,
+    "order": 9
+  },
+  "children": {
+    "what": {"ui": {"text": "You won!", "font": 40, "color": "#ffc857"}},
+    "again": {"ui": {"kind": "button", "text": "Play again", "font": 22, "back": "#2f7f86", "size": [240, 46]}}
+  }
+}

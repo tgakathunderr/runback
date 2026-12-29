@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "platform_2d", "size": [3, 0.5], "layer": 1},
+  "body": {"kind": "kinematic", "shape": "box", "size": [3, 0.5, 1], "friction": 0.9},
+  "mover": {"path": [[0, 0, 0], [5, 0, 0]], "speed": 2, "wait": 0.6}
+}

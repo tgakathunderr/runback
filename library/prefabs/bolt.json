@@ -1,0 +1,7 @@
+{
+  "tags": ["shot"],
+  "mesh": {"shape": "bolt", "shadow": false},
+  "body": {"trigger": true, "shape": "sphere", "size": [0.3, 0.3, 0.3]},
+  "script": "shot",
+  "trail": {"time": 0.12, "width": [0.16, 0], "colors": ["#ffe28a", "#ff7a2a"], "glow": 2}
+}

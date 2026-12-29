@@ -1,0 +1,1 @@
+{"mesh": {"shape": "cylinder", "size": [1.2, 1.1, 1.2], "color": "#e3bf62", "texture": "straw", "tile": [4, 1]}, "body": {"mass": 0.5, "friction": 0.7}}

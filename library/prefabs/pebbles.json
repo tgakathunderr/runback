@@ -1,0 +1,5 @@
+{
+  "mesh": {"shape": "rock", "color": "#96928a", "rough": 0.95, "shadow": false},
+  "scale": 0.14,
+  "scatter": {"count": 250, "area": [30, 12, 30], "scale": [0.4, 1.8], "sink": 0.03, "lean": 1, "far": 35, "seed": 7}
+}

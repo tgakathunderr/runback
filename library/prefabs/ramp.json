@@ -1,0 +1,4 @@
+{
+  "mesh": "ramp",
+  "body": {"kind": "static", "shape": "wedge", "size": [2, 1.5, 4], "offset": [0, 0.75, 0], "friction": 0.9}
+}

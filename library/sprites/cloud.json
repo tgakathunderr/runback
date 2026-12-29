@@ -1,0 +1,17 @@
+{
+  "palette": {"a": "#ffffff", "b": "#dbe6f0"},
+  "rows": [
+    "............................",
+    ".........aaaaaaa............",
+    ".......aaaaaaaaaaa..........",
+    "......aaaaaaaaaaaaa.........",
+    ".....aaaaaaaaaaaaaaa........",
+    "....aaaaaaaaaaaaaaaaaaaaa...",
+    "..aaabbaaaaaaaaaaaaaaaaaaa..",
+    ".aaaabbaaaaaaaaaaaaaaaaaaaa.",
+    ".bbaaabbbabaaaaaaaaaabaaabb.",
+    "..bbaaaabbbbaaaaaaaabbaaabb.",
+    "...bbbbbb..bbaaaaaabbbbbb...",
+    "............bbbbbbbb........"
+  ]
+}

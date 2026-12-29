@@ -1,0 +1,5 @@
+{
+  "tags": ["barrel"],
+  "mesh": "barrel",
+  "body": {"shape": "cylinder", "size": [0.72, 1, 0.72], "mass": 0.25, "friction": 0.5}
+}

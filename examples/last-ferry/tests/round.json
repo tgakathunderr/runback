@@ -1,0 +1,12 @@
+{
+  "note": "All three farms and onto the ferry, as fast as a careful driver can.",
+  "scene": "main",
+  "seed": 1,
+  "steps": [
+    {"play": "wait up:98 right+up:14 up:7 left+up:7 up:7 right+up:14 up:28 left+up:7 up:14 right+up:7 up:35 right+up:7 up:28 right+up:14 up:21 right+up:14 up:14 right+up:14 up:28 right+up:21 up:21 right+up:14 up:7 left+up:7 up:14 right+up:14 up:56 right+up:14 up:7 left+up:7 up:7 right+up:21 up:21 right+up:14 up:14 right+up:14 up:14 right+up:14 up:7 left+up:7 up:7 right+up:28 up:7 left+up:7 up:7 right+up:14 up:14 right+up:21 up:7 left+up:28 up:7 left+up:14 up:21 left+up:7 up:14 left+up:7 up:14 wait:63 down:7", "until": "w.outcome", "expect": ["w.outcome === 'win'", "w.vars.left === 0", "w.vars.time > 20"]},
+    {
+      "play": "wait:420",
+      "expect": ["w.get('ferry').pos[2] > 85", "v.flat(w.get('van').pos, w.get('ferry').pos) < 6", "w.get('van').pos[1] > 1.5", "w.get('shore').camera.active"]
+    }
+  ]
+}

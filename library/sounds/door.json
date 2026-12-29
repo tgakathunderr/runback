@@ -1,0 +1,10 @@
+{
+  "wave": "saw",
+  "freq": 90,
+  "to": 130,
+  "time": 0.5,
+  "attack": 0.08,
+  "vibrato": 9,
+  "decay": 1,
+  "volume": 0.12
+}

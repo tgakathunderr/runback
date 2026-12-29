@@ -1,0 +1,8 @@
+{
+  "parts": [
+    {"shape": "sphere", "sides": 24, "size": 0.5, "pos": [0, 0, 0], "color": "#f7f3ea", "rough": 0.35},
+    {"shape": "torus", "size": [0.51, 0.05, 0.51], "pos": [0, 0, 0], "color": "#c8442f", "rot": [0, 0, 0]},
+    {"shape": "torus", "size": [0.51, 0.05, 0.51], "pos": [0, 0, 0], "color": "#c8442f", "rot": [90, 0, 0]},
+    {"shape": "torus", "size": [0.51, 0.05, 0.51], "pos": [0, 0, 0], "color": "#c8442f", "rot": [0, 0, 90]}
+  ]
+}

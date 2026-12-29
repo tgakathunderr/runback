@@ -1,0 +1,7 @@
+{
+  "mesh": {"shape": "drone"},
+  "body": {"trigger": true, "size": 0.8},
+  "nav": {"speed": 2.6, "sight": 6.5, "stop": 0.1, "radius": 0.4},
+  "script": "drone",
+  "children": {"eye": {"light": {"kind": "point", "color": "#ff5533", "power": 1.4, "range": 3.5}}}
+}

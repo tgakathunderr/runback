@@ -1,0 +1,9 @@
+{
+  "note": "One person cannot pass the first gate.",
+  "scene": "abbey",
+  "seed": 1,
+  "steps": [
+    {"play": "p2.leave right:52 up:26", "expect": ["w.get('gate1').state.up", "w.get('friend2') === null"]},
+    {"play": "down:20 right:200", "expect": ["w.get('friend1').pos[0] < 10.3", "!w.get('gate1').state.up"]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "wave": "noise",
+  "freq": 3000,
+  "to": 300,
+  "time": 0.5,
+  "volume": 0.35,
+  "decay": 2
+}

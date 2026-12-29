@@ -1,0 +1,24 @@
+{
+  "palette": {
+    "k": "#1d1a26",
+    "w": "#ffffff",
+    "a": "#dfe6ee",
+    "b": "#8d9aaa",
+    "r": "#e0483a",
+    "c": "#5ad0f0",
+    "y": "#ffb030"
+  },
+  "rows": [
+    "rr............",
+    "arr...........",
+    "aaaa..........",
+    "aaaaaabb......",
+    "yaaaaaaaccbb..",
+    "yaaaaaaacccaaa",
+    "ybbbbbbbbbbb..",
+    "bbbbbbbb......",
+    "bbbb..........",
+    "brr...........",
+    "rr............"
+  ]
+}

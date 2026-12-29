@@ -1,0 +1,4 @@
+{
+  "mesh": "palm",
+  "body": {"kind": "static", "shape": "cylinder", "size": [0.48, 3, 0.48], "offset": [0, 1.5, 0]}
+}

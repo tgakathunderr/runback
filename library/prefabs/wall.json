@@ -1,0 +1,4 @@
+{
+  "mesh": "wall",
+  "body": {"kind": "static", "shape": "box", "size": [4, 3, 0.8], "offset": [0, 1.5, 0]}
+}

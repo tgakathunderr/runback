@@ -1,0 +1,6 @@
+{
+  "mesh": "chest",
+  "body": {"kind": "static", "shape": "box", "size": [1, 0.7, 0.66], "offset": [0, 0.35, 0]},
+  "script": {"use": "chest", "holds": "coin", "many": 3},
+  "children": {"lid": {"mesh": "chest_lid", "pos": [0, 0.48, -0.32]}}
+}

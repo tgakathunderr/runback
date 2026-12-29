@@ -1,0 +1,10 @@
+{
+  "note": "A van in the sea floats for a moment and is then put back on the road.",
+  "scene": "main",
+  "seed": 1,
+  "steps": [
+    {"play": "up:30 up+left:240 up:240", "until": "w.vars.hint === '@hint.wet'"},
+    {"play": "wait:60", "expect": ["w.get('van').pos[1] > -1", "!w.outcome"]},
+    {"play": "wait:120", "expect": ["w.get('van').pos[1] > 1.4", "w.get('van').grounded", "w.vars.hint === '@hint.farms'"]}
+  ]
+}

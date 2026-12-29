@@ -1,0 +1,5 @@
+{
+  "sprite": {"image": "spikes_2d", "size": [1, 0.5], "layer": 2},
+  "body": {"trigger": true, "shape": "box", "size": [0.8, 0.4, 1]},
+  "script": "hurt"
+}

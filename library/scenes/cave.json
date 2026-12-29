@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "mode": "3d",
+    "sky": "#2a2c38",
+    "ambient": 0.4,
+    "fog": {"color": "#14151d", "near": 16, "far": 60},
+    "effects": {"bloom": 0.7, "ao": 0.8, "exposure": 1.35, "tone": "film"}
+  },
+  "entities": {
+    "ground": {
+      "mesh": {"size": [24, 1, 24], "tile": [10, 10], "rough": 0.95, "color": "#8d8478", "texture": "dirt"},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "hero": {"prefab": "hero", "pos": [0, 0.9, 0]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 3.2, 7], "fov": 55}},
+    "back": {
+      "mesh": {"size": [24, 7, 1], "color": "#8d8478", "texture": "stone", "normal": "stone_bumps", "tile": [8, 2.4]},
+      "body": "static",
+      "pos": [0, 3.5, -9]
+    },
+    "left": {
+      "mesh": {"size": [1, 7, 24], "color": "#8d8478", "texture": "stone", "normal": "stone_bumps", "tile": [8, 2.4]},
+      "body": "static",
+      "pos": [-9, 3.5, 0]
+    },
+    "right": {
+      "mesh": {"size": [1, 7, 24], "color": "#8d8478", "texture": "stone", "normal": "stone_bumps", "tile": [8, 2.4]},
+      "body": "static",
+      "pos": [9, 3.5, 0]
+    },
+    "torch_1": {"prefab": "torch", "pos": [-3, 1.6, -8.4]},
+    "torch_2": {"prefab": "torch", "pos": [3, 1.6, -8.4]},
+    "rock": {"prefab": "rock", "pos": [-5, 0, -5]}
+  }
+}

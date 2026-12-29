@@ -1,0 +1,4 @@
+{
+  "mesh": "lantern",
+  "children": {"light": {"light": {"kind": "point", "color": "#ffc37a", "power": 1.4, "range": 8}, "pos": [0, 0.25, 0]}}
+}

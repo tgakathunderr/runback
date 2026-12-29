@@ -1,0 +1,13 @@
+{
+  "tags": ["goal"],
+  "mesh": "flag",
+  "body": {"trigger": true, "shape": "cylinder", "size": [1.6, 3, 1.6], "offset": [0, 1.5, 0]},
+  "script": "goal",
+  "children": {
+    "cloth": {
+      "mesh": {"shape": "flag_cloth", "color": "#e0483a"},
+      "pos": [0.04, 2.85, 0],
+      "animator": {"play": "flutter"}
+    }
+  }
+}

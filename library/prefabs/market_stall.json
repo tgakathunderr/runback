@@ -1,0 +1,4 @@
+{
+  "mesh": "market_stall",
+  "body": {"kind": "static", "shape": "box", "size": [2.6, 1, 1.05], "offset": [0, 0.5, 0]}
+}

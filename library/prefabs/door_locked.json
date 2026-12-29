@@ -1,0 +1,11 @@
+{
+  "prefab": "door",
+  "script": {"use": "door", "key": "keys", "stays": true},
+  "children": {
+    "leaf": {
+      "mesh": {"shape": "door_leaf", "color": "#5d7fa8"},
+      "pos": [-0.53, 0, 0],
+      "body": {"kind": "kinematic", "shape": "box", "size": [1.04, 2.2, 0.09], "offset": [0.52, 1.11, 0]}
+    }
+  }
+}

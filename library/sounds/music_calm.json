@@ -1,0 +1,8 @@
+{
+  "wave": "triangle",
+  "notes": "C3+E4 G4 C5 E5 G4 C5 E5 - A2+C4 E4 A4 C5 E4 A4 C5 - F2+A3 C4 F4 A4 C4 F4 A4 - G2+B3 D4 G4 B4 D4 G4 D5 -",
+  "bpm": 168,
+  "decay": 0.8,
+  "volume": 0.26,
+  "loop": true
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["boat"],
+  "mesh": "rowboat",
+  "body": {
+    "shape": "box",
+    "size": [1.15, 0.34, 2.9],
+    "offset": [0, -0.02, 0.2],
+    "mass": 0.35,
+    "friction": 0.4,
+    "drag": 0.4
+  }
+}

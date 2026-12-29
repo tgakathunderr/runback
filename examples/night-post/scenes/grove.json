@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "ground": {
+      "mesh": {"shape": "drifts", "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": {"kind": "static", "shape": "mesh"}
+    },
+    "flakes": {"prefab": "snowfall", "pos": [0, 11, 0]},
+    "fir1": {"prefab": "fir", "pos": [2.63, 0.25, -12.52], "rot": [0, 271, 0], "scale": 1.35},
+    "fir2": {"prefab": "fir", "pos": [-10.78, 0.04, -14.12], "rot": [0, 177, 0], "scale": 1.41},
+    "fir3": {"prefab": "fir", "pos": [-6.16, 0.47, 4.96], "rot": [0, 246, 0], "scale": 0.88},
+    "fir4": {"prefab": "fir", "pos": [13.86, 0.28, 5.33], "rot": [0, 225, 0], "scale": 1.32},
+    "fir5": {"prefab": "fir", "pos": [-4.1, 0.54, -5.65], "rot": [0, 321, 0], "scale": 1.21},
+    "fir6": {"prefab": "fir", "pos": [-3.77, 0.17, -13.85], "rot": [0, 348, 0], "scale": 1},
+    "fir7": {"prefab": "fir", "pos": [-15.12, 0.1, 4.97], "rot": [0, 358, 0], "scale": 0.83},
+    "fir8": {"prefab": "fir", "pos": [-14.82, -0.02, 12.59], "rot": [0, 37, 0], "scale": 1.02},
+    "fir9": {"prefab": "fir", "pos": [3.98, 1.24, 2.89], "rot": [0, 308, 0], "scale": 1.43},
+    "stone1": {"prefab": "stone", "pos": [8.27, 0.12, 1.73], "rot": [0, 280, 0], "scale": 0.93},
+    "stone2": {"prefab": "stone", "pos": [-9.65, 0.02, 1.28], "rot": [0, 292, 0], "scale": 1.28},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

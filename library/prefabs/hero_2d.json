@@ -1,0 +1,14 @@
+{
+  "tags": ["player"],
+  "sprite": {"image": "hero_2d", "size": [1, 1.42], "layer": 5},
+  "character": {"radius": 0.38, "height": 1.36, "speed": 7, "jump": 2.6},
+  "animator": {
+    "fade": 0,
+    "rules": [
+      {"when": "!grounded", "play": "jump_2d"},
+      {"when": "speed > 0.5", "play": "run_2d"},
+      {"when": "true", "play": "idle_2d"}
+    ]
+  },
+  "script": {"use": "health", "max": 3, "show": "health", "end": "back"}
+}

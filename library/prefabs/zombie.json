@@ -1,0 +1,7 @@
+{
+  "tags": ["enemy"],
+  "mesh": "zombie",
+  "character": {"radius": 0.32, "height": 1.75, "control": "script", "speed": 2.4},
+  "animator": {"rules": [{"when": "speed > 0.2", "play": "walk"}, {"when": "true", "play": "idle"}], "speed": 0.8},
+  "script": [{"use": "guard", "sight": 16, "angle": 180, "patrol": [3, 0, 0], "forget": 8}, {"use": "health", "max": 2}]
+}

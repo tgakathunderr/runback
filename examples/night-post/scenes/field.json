@@ -1,0 +1,17 @@
+{
+  "entities": {
+    "ground": {
+      "mesh": {"shape": "drifts", "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": {"kind": "static", "shape": "mesh"}
+    },
+    "flakes": {"prefab": "snowfall", "pos": [0, 11, 0]},
+    "fir1": {"prefab": "fir", "pos": [2.87, 0.12, 11.54], "rot": [0, 165, 0], "scale": 1.07},
+    "fir2": {"prefab": "fir", "pos": [13.52, 0.08, 11.6], "rot": [0, 194, 0], "scale": 1.33},
+    "fir3": {"prefab": "fir", "pos": [-10.82, 0.13, 2.31], "rot": [0, 186, 0], "scale": 1.07},
+    "stone1": {"prefab": "stone", "pos": [-0.01, 0.02, -9.44], "rot": [0, 338, 0], "scale": 1.2},
+    "stone2": {"prefab": "stone", "pos": [7.52, 0.55, 10.05], "rot": [0, 114, 0], "scale": 1.22},
+    "stone3": {"prefab": "stone", "pos": [4.22, 1.26, 1.91], "rot": [0, 206, 0], "scale": 1.25},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

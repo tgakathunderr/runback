@@ -1,0 +1,17 @@
+{
+  "palette": {"s": "#6d7480", "d": "#474d58", "l": "#8f97a3", "k": "#16151c"},
+  "rows": [
+    "................",
+    "..llllllllllll..",
+    ".lsssssssssssl..",
+    ".ssssdssssdsss..",
+    "..dkkkkkkkkkd...",
+    "..skkkkkkkkks...",
+    "..dkkkkkkkkkd...",
+    "..skkkkkkkkks...",
+    "..dkkkkkkkkkd...",
+    "..skkkkkkkkks...",
+    ".ddkkkkkkkkkdd..",
+    ".lssssssssssssl."
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mesh": "gate",
+  "body": {"kind": "kinematic", "shape": "box", "size": [0.3, 2.6, 2]},
+  "script": "gate"
+}

@@ -1,0 +1,4 @@
+{
+  "mesh": "room",
+  "body": {"kind": "static", "shape": "parts"}
+}

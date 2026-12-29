@@ -1,0 +1,6 @@
+{
+  "tags": ["enemy"],
+  "sprite": {"image": "walker_2d", "size": [1, 0.84], "fps": 6, "layer": 4},
+  "character": {"control": "script", "radius": 0.4, "height": 0.82, "speed": 2, "jump": 0},
+  "script": ["patrol", {"use": "health", "max": 1, "safe": 0}]
+}

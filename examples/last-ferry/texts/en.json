@@ -1,0 +1,10 @@
+{
+  "parcels": {"by": "left", "one": "1 parcel left", "other": "{left} parcels left"},
+  "clock": {"by": "time", "one": "The ferry leaves in 1 second", "other": "The ferry leaves in {time} seconds"},
+  "hint.farms": "Follow the arrow and drive through the gates",
+  "hint.ferry": "All delivered. Now to the ferry!",
+  "hint.wet": "Too deep! Back to the road",
+  "hint.more": "The farms are still waiting for their parcels",
+  "won": "On board, with {time} s to spare",
+  "late": "The ferry has left without you"
+}

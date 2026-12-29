@@ -1,0 +1,6 @@
+{
+  "tags": ["shot"],
+  "sprite": {"image": "bolt_2d", "size": [0.5, 0.2], "glow": 2, "layer": 4},
+  "body": {"trigger": true, "shape": "box", "size": [0.4, 0.2, 1]},
+  "script": "shot"
+}

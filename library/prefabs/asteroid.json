@@ -1,0 +1,6 @@
+{
+  "tags": ["enemy"],
+  "sprite": {"image": "rock_2d", "size": [1.4, 1.4], "layer": 3},
+  "body": {"trigger": true, "shape": "sphere", "size": [1.2, 1.2, 1]},
+  "script": ["tumble", {"use": "health", "max": 2, "safe": 0}]
+}

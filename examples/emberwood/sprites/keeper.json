@@ -1,0 +1,69 @@
+{
+  "palette": {
+    "k": "#1a1420",
+    "c": "#6b3f5b",
+    "C": "#8f5675",
+    "f": "#f1c9a0",
+    "y": "#ffd98a",
+    "o": "#f2902c",
+    "b": "#3a2a3a"
+  },
+  "frames": [
+    [
+      "...ccc....",
+      "..cCCCc...",
+      "..cfffc...",
+      "..cfkfc...",
+      "..cfffc...",
+      ".cCCCCCc..",
+      ".cCCCCCcyy",
+      ".cCCCCCboo",
+      ".cCCCCc.yy",
+      "..cccc....",
+      "..b..b....",
+      "..b..b...."
+    ],
+    [
+      "...ccc....",
+      "..cCCCc...",
+      "..cfffc...",
+      "..cfkfc...",
+      "..cfffc...",
+      ".cCCCCCc..",
+      ".cCCCCCcyy",
+      ".cCCCCCboo",
+      ".cCCCCc.yy",
+      "..cccc....",
+      "..b...b...",
+      ".b.....b.."
+    ],
+    [
+      "...ccc....",
+      "..cCCCc...",
+      "..cfffc...",
+      "..cfkfc...",
+      "..cfffc...",
+      ".cCCCCCc..",
+      ".cCCCCCcyy",
+      ".cCCCCCboo",
+      ".cCCCCc.yy",
+      "..cccc....",
+      "...bb.....",
+      "...bb....."
+    ],
+    [
+      "...ccc....",
+      "..cCCCc...",
+      "..cfffc...",
+      "..cfkfc...",
+      "..cfffc...",
+      ".cCCCCCc..",
+      ".cCCCCCcyy",
+      ".cCCCCCboo",
+      ".cCCCCcbyy",
+      ".cccccc...",
+      ".b....b...",
+      "b......b.."
+    ]
+  ]
+}

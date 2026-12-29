@@ -1,0 +1,9 @@
+{
+  "note": "Three gulls that circle over the pier.",
+  "mover": {"spin": [0, -16, 0]},
+  "children": {
+    "one": {"prefab": "gull", "pos": [15, 0, 0]},
+    "two": {"prefab": "gull", "pos": [12, 1.4, 5]},
+    "three": {"prefab": "gull", "pos": [17, 2.2, -5]}
+  }
+}

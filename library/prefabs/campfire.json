@@ -1,0 +1,4 @@
+{
+  "mesh": "campfire",
+  "children": {"flame": {"prefab": "fire", "pos": [0, 0.3, 0]}}
+}

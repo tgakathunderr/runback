@@ -1,0 +1,6 @@
+{
+  "tags": ["enemy"],
+  "mesh": "slime",
+  "character": {"speed": 3.4, "jump": 1, "radius": 0.4, "height": 0.8, "control": "script"},
+  "script": ["hopper", {"use": "health", "max": 1}]
+}

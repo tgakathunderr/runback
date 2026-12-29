@@ -1,0 +1,6 @@
+{
+  "entities": {
+    "ground": {"mesh": {"size": [40, 1, 40], "color": "#7c9a6b"}, "body": "static", "pos": [0, -0.5, 0]},
+    "cam": {"pos": [0, 6, 12], "camera": {"look": [0, 1, 0]}}
+  }
+}

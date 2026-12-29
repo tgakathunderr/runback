@@ -1,0 +1,14 @@
+{
+  "tags": ["car", "player"],
+  "mesh": "truck",
+  "body": {"mass": 6, "shape": "parts", "friction": 0.4},
+  "car": {"speed": 15, "accel": 6, "steer": 32},
+  "script": "motor",
+  "children": {
+    "fl": {"prefab": "tyre", "pos": [0.9, -0.42, 1.75], "scale": [1.2, 1.2, 1.2]},
+    "fr": {"prefab": "tyre", "pos": [-0.9, -0.42, 1.75], "scale": [1.2, 1.2, 1.2]},
+    "rl": {"prefab": "tyre", "pos": [0.9, -0.42, -1.6], "scale": [1.2, 1.2, 1.2]},
+    "rr": {"prefab": "tyre", "pos": [-0.9, -0.42, -1.6], "scale": [1.2, 1.2, 1.2]},
+    "motor": {"sound": {"play": "motor", "loop": true, "volume": 0.5, "range": 40}}
+  }
+}

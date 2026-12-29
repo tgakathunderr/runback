@@ -1,0 +1,11 @@
+{
+  "body": {"trigger": true, "size": [0.8, 1.2, 0.8]},
+  "mover": {"spin": [0, 120, 0]},
+  "script": "cell",
+  "children": {
+    "core": {"mesh": {"shape": "cylinder", "size": [0.3, 0.6, 0.3], "color": "#8ff0e0", "glow": 0.9}},
+    "cage": {"mesh": {"shape": "cellcage", "metal": 0.8, "rough": 0.35}},
+    "light": {"light": {"kind": "point", "color": "#7ff0dc", "power": 1.6, "range": 4, "shadow": false}}
+  },
+  "pos": [0, 0.7, 0]
+}

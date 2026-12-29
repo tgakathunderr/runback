@@ -1,0 +1,14 @@
+{
+  "note": "The end of the valley. Too steep to climb.",
+  "entities": {
+    "ground": {
+      "mesh": {"size": [40, 1, 40], "texture": "snow", "rough": 0.85, "tile": [10, 10]},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "peak": {"mesh": {"shape": "peak"}, "pos": [0, -1, 0]},
+    "wall": {"body": {"kind": "static", "shape": "box", "size": [40, 30, 40]}, "pos": [0, 14, 0]},
+    "try_moon": {"light": {"kind": "sun", "dir": [0.5, -1, -0.45]}},
+    "try_cam": {"camera": {"look": [0, 0, 0]}, "pos": [0, 22, 24]}
+  }
+}

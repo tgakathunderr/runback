@@ -1,0 +1,36 @@
+{
+  "tags": ["player"],
+  "character": {"radius": 0.34, "height": 1.7, "speed": 5.5, "jump": 1.2},
+  "animator": {
+    "rules": [
+      {"when": "!grounded", "play": "jump"},
+      {"when": "speed > 0.4", "play": "walk"},
+      {"when": "true", "play": "rest"}
+    ]
+  },
+  "script": "keeper",
+  "children": {
+    "coat": {"mesh": {"shape": "coat", "color": "#e2b33c"}, "pos": [0, -0.85, 0]},
+    "head": {"mesh": {"shape": "head"}, "pos": [0, 0.55, 0]},
+    "armL": {
+      "pos": [-0.34, 0.25, 0],
+      "children": {
+        "m": {"mesh": {"shape": "capsule", "size": [0.17, 0.62, 0.17], "color": "#c4962c"}, "pos": [0, -0.25, 0]}
+      }
+    },
+    "armR": {
+      "pos": [0.34, 0.25, 0],
+      "children": {
+        "m": {"mesh": {"shape": "capsule", "size": [0.17, 0.62, 0.17], "color": "#c4962c"}, "pos": [0, -0.25, 0]}
+      }
+    },
+    "legL": {
+      "pos": [-0.14, -0.4, 0],
+      "children": {"m": {"mesh": {"shape": "box", "size": [0.2, 0.45, 0.26], "color": "#2b3548"}, "pos": [0, -0.22, 0]}}
+    },
+    "legR": {
+      "pos": [0.14, -0.4, 0],
+      "children": {"m": {"mesh": {"shape": "box", "size": [0.2, 0.45, 0.26], "color": "#2b3548"}, "pos": [0, -0.22, 0]}}
+    }
+  }
+}

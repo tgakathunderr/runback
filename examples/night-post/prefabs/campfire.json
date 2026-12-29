@@ -1,0 +1,20 @@
+{
+  "tags": ["warm"],
+  "mesh": {"shape": "embers"},
+  "sound": {"play": "fire", "loop": true, "range": 11, "volume": 0.9},
+  "children": {
+    "flames": {
+      "pos": [0, 0.25, 0],
+      "particles": {
+        "rate": 34,
+        "life": 0.8,
+        "speed": 2,
+        "spread": 0.2,
+        "area": [0.5, 0.3, 0.5],
+        "size": [0.4, 0.05],
+        "colors": ["#ffd27a", "#e2461c"],
+        "glow": 3
+      }
+    }
+  }
+}

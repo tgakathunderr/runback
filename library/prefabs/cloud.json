@@ -1,0 +1,4 @@
+{
+  "sprite": {"image": "cloud", "size": [3.4, 1.45], "opacity": 0.9, "layer": -8},
+  "mover": {"path": [[0, 0, 0], [3, 0, 0]], "speed": 0.2}
+}

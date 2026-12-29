@@ -1,0 +1,4 @@
+{
+  "note": "The mark that a wheel leaves behind.",
+  "trail": {"time": 5, "width": [0.24, 0.24], "colors": ["#5b4a34", "#8d7a58"], "glow": 0, "opacity": 0.6, "flat": true}
+}

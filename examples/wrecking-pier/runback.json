@@ -1,0 +1,14 @@
+{
+  "name": "Wrecking Pier",
+  "main": "title",
+  "size": [960, 540],
+  "inputs": {
+    "move": {
+      "up": ["KeyW", "ArrowUp"],
+      "down": ["KeyS", "ArrowDown"],
+      "left": ["KeyA", "ArrowLeft"],
+      "right": ["KeyD", "ArrowRight"]
+    },
+    "cut": ["Space", "Mouse0"]
+  }
+}

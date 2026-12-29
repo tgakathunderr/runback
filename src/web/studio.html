@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="runback" content="{{token}}">
+<title>Runback studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23202a25'/%3E%3Cpath d='M8 4 3 8l5 4zM13 4 8 8l5 4z' fill='%23f2602c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/web/studio.css">
+<script type="module" src="/src/web/studio.js"></script>
+</head>
+<body>
+<header class="plate">
+  <p class="maker">Runback</p>
+  <h1 id="title">Opening the project</h1>
+  <button id="arrange" class="switch" type="button" aria-pressed="false" title="Move, change and add things in the scene (A)">Arrange the scene</button>
+  <button id="files" class="switch" type="button" aria-pressed="false" title="Write scripts, models, sounds and everything else (E)">Open the files</button>
+  <label class="lamp"><input type="checkbox" id="follow" checked><span aria-hidden="true"></span>Follow the agent</label>
+</header>
+<main class="bench">
+  <section id="desk" class="desk" aria-label="Files" hidden>
+    <nav class="folders" aria-label="Files of the project">
+      <input id="sift" type="search" placeholder="Find a file" aria-label="Find a file" autocomplete="off" spellcheck="false">
+      <div id="drawer" class="drawer"></div>
+      <form id="fresh" class="fresh"><select id="kind" aria-label="Folder of the new file"></select><input id="fresh-name" placeholder="new file" aria-label="Name of the new file" autocomplete="off" spellcheck="false" required><button type="submit" title="Make it">+</button></form>
+    </nav>
+    <div class="writer">
+      <div class="heading"><h2 id="file"></h2><input id="seek" type="search" placeholder="Find in it" aria-label="Find in this file" autocomplete="off" spellcheck="false">
+        <button type="button" id="reopen" hidden>Show theirs</button><button type="button" id="drop" title="Remove this file">Remove</button><button type="button" id="unsave" title="Take back what was saved last">Undo save</button><button type="button" id="save" class="save" title="Save (Ctrl+S). The run is played again with it">Save</button></div>
+      <div id="paper" class="paper"></div>
+      <ul id="troubles" class="troubles" aria-label="What is wrong with it"></ul>
+    </div>
+  </section>
+  <section class="gate" aria-label="Game">
+    <div id="tools" class="tools" role="toolbar" aria-label="Arranging" hidden>
+      <div class="set" role="group" aria-label="Tool">
+        <button type="button" data-tool="move" aria-pressed="true" title="Move (W). Arrow keys move by one step of the grid">Move</button>
+        <button type="button" data-tool="turn" aria-pressed="false" title="Turn (E)">Turn</button>
+        <button type="button" data-tool="size" aria-pressed="false" title="Size (R)">Size</button>
+        <button type="button" data-tool="paint" id="tool-paint" aria-pressed="false" title="Paint squares of this map (B)" hidden>Paint</button>
+      </div>
+      <label id="brush-box" hidden>with <select id="brush"></select></label>
+      <label>Grid <select id="grid"><option value="0">off</option><option value="0.1">0.1</option><option value="0.25">0.25</option><option value="0.5" selected>0.5</option><option value="1">1</option></select></label>
+      <label>Look from <select id="look"><option value="game">the game</option><option value="auto">outside</option><option value="top">above</option><option value="front">the front</option><option value="side">the side</option></select></label>
+      <label>Scene <select id="scene"></select></label>
+      <div class="set" role="group" aria-label="Things">
+        <button type="button" id="add" aria-haspopup="true">Add</button>
+        <button type="button" id="copy" title="Another one like it (Ctrl+D)">Copy</button>
+        <button type="button" id="remove" title="Take it out of the scene (Delete)">Delete</button>
+      </div>
+      <div class="set" role="group" aria-label="Steps">
+        <button type="button" id="undo" title="Take the last change back (Ctrl+Z)">Undo</button>
+        <button type="button" id="redo" title="Make it again (Ctrl+Y)">Redo</button>
+      </div>
+    </div>
+    <div id="things" class="things" popover></div>
+    <div id="stage" tabindex="-1"></div>
+    <svg id="hands" class="hands" hidden aria-hidden="true"></svg>
+    <p id="slate" class="slate" role="status"></p>
+  </section>
+  <section id="sample" class="sample" aria-label="What this file is" hidden></section>
+  <aside class="bins">
+    <section aria-labelledby="cast-h"><h2 id="cast-h">In the scene</h2><ul id="cast" class="cast"></ul></section>
+    <section id="sheet" class="sheet" aria-label="Change it" hidden>
+      <input id="name" class="name" aria-label="Name" autocomplete="off" spellcheck="false">
+      <p id="where" class="where"></p>
+      <div id="reach" class="set" role="group" aria-label="What a change applies to"><button type="button" id="here" aria-pressed="true">Only this one</button><button type="button" id="all" aria-pressed="false"></button></div>
+      <div id="parts" class="parts"></div>
+      <div id="fields" class="fields"></div>
+      <button type="button" id="reuse" class="reuse" title="Keep it as a prefab that more of the same can be made from">Make it reusable</button>
+    </section>
+    <section class="watching" aria-labelledby="card-h"><h2 id="card-h">Details</h2><pre id="card" class="card" tabindex="0">Pick something in the picture or the list.</pre></section>
+    <section aria-labelledby="notes-h" class="grow watching"><h2 id="notes-h">What happened</h2><ol id="notes" class="notes"></ol></section>
+  </aside>
+  <section class="flatbed" aria-label="Timeline">
+    <div class="transport">
+      <output id="counter" class="counter" aria-label="Position">0:00.00</output>
+      <div class="keys" role="group" aria-label="Playback">
+        <button id="first" title="Back to the start (Home)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M16 4 7 10l9 6z"/></svg><span>Start</span></button>
+        <button id="back" title="One tick back (Left)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4 5 10l8 6z"/></svg><span>Back</span></button>
+        <button id="run" class="main" title="Play or pause (Space)"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M5 3l12 7-12 7z"/><path class="halt" d="M5 3h4v14H5zM11 3h4v14h-4z"/></svg><span>Play</span></button>
+        <button id="next" title="One tick on (Right)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l8 6-8 6z"/></svg><span>Step</span></button>
+      </div>
+      <label class="speed">Speed <select id="speed"><option value="0.25">quarter</option><option value="0.5">half</option><option value="1" selected>normal</option><option value="3">3x</option></select></label>
+      <button id="take" class="record" title="Play the game yourself from this moment (R). Escape stops."><i aria-hidden="true"></i><span>Play it yourself</span></button>
+      <button id="send" class="send" hidden>Give this take to the agent</button>
+    </div>
+    <div id="film" class="film"></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "mesh": "windmill",
+  "body": {"kind": "static", "shape": "mesh"},
+  "children": {"sails": {"mesh": "windmill_sails", "pos": [0, 6.4, 2.1], "mover": {"spin": [0, 0, 28]}}}
+}

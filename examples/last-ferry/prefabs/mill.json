@@ -1,0 +1,5 @@
+{
+  "mesh": "mill",
+  "body": {"kind": "static", "shape": "box", "size": [4, 7, 4], "offset": [0, 3.5, 0]},
+  "children": {"sails": {"mesh": "sails", "pos": [0, 6.7, 2.4], "mover": {"spin": [0, 0, -34]}}}
+}

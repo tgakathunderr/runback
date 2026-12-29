@@ -1,0 +1,20 @@
+{
+  "sprite": {"image": "hearth", "size": [1.6, 1.6], "layer": 2},
+  "body": {"trigger": true},
+  "script": "hearth",
+  "children": {
+    "fire": {
+      "particles": {
+        "rate": 0,
+        "life": 0.9,
+        "speed": 2.2,
+        "spread": 0.35,
+        "size": [0.3, 0],
+        "colors": ["#ffe39a", "#f2602c"],
+        "area": [0.6, 0, 0],
+        "on": true
+      },
+      "pos": [0, 0.1, 0.1]
+    }
+  }
+}

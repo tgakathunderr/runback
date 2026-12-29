@@ -1,0 +1,33 @@
+{
+  "palette": {"a": "#1f3140", "b": "#263c44"},
+  "rows": [
+    "........................................................................................................................",
+    "........................................................................................................................",
+    "........................................................................................................................",
+    "........................................................................................................................",
+    "........................................................................................................................",
+    "..............................aaa........................aaa............................................................",
+    "..............aaa.............aaa................aaa....aaaaa...........................................................",
+    "..............aaa............aaaaa..............aaaaa..aaaaaaa..........................................................",
+    "aa...........aaaaa..........aaaaaaa............aaaaaaaaaaaaaaaa...aaa........................aaa........................",
+    "aaa.........aaaaaaa........aaaaaaaaa..........aaaaaaaaaaaaaaaaaa..aaa......aaa...............aaa............aaa......aaa",
+    "aaaa........aaaaaaa.......aaaaaaaaaaa....aaa.aaaaaaaaaaaaaaaaaaaaaaaaa....aaaaa...aaa.......aaaaa...........aaa.....aaaa",
+    "aaaaa.aaa..aaaaaaaaa.aaa.aaaaaaaaaaaaa..aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..aaaaaaa.aaaaa.....aaaaaaa.........aaaaa...aaaaa",
+    "aaaaaaaaaaaaaaaaaaaaaaaaa....aaaaa..bbbaaaaaaaaaaaaaaaaaaaaaa..aaaaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaa..aaa..aaaaaaa.aaaaaa",
+    "aaaaaaaaaaa..aaaaa.aaaaaaa...aaaaa.bbbbbaaaaaaa.aaaaa..aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaa.aaaaaaaaaaaaaa",
+    "aaaaaaaaaaaa.aaaaaaabbbaaaa.aaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "aaaaaaaaaaaaaaaaaaaabbbaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaa.aabbbaaaaaaabbbaaaaabbbbb..aaaaa.aaaaaaaaaaaaabbbaaaaaa",
+    "aaaaaaaaaabbbaaaaaabbbbbaaaaabbbbbbbbbbbbbbaaaaabbbaaaaaaaaaaaaaaaabbb....aabbbbbaaabbbbbbbaaaaaaaaaaaaaaaaaaabbbbb.aaaa",
+    "aaaaaaaaabbbbbaaaabbbbbbbaaaabbbbbbbbbbbbbbbaaabbbbbaaaaaaaaaaaaaabbbbb..aabbbbbbbabbbbbbbbbaaaabbbaaaaabbbaabbbbbbbaaaa",
+    "bbaaaaaabbbbbbbaabbbbbbbbbaabbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaabbbbbbbaabbbbbbbbbbbbbbbbbbbaabbbbbaaaabbbabbbbbbbbbaaa",
+    "bbbaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbaaaaabbbbbbbbbaaaaabbbaaabbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbaa",
+    "bbbbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbaabbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba",
+    "bbbbbbbbbbbbbbbbbbabbbbbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "bbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbaaaaabbbbbaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+    "bbbbbbbaabbbbbaaaabbbbbbbaaabbbbbbbbbbbbbbbbaaabbbbbaaabbbbbbbbbbbbbbbb..aabbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+    "bbbbbbbbbbbbbbbaabbbbbbbbbaabbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbbbbbaabbbbbaaabbbbbbbbbbbbbbaaa",
+    "bbbaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbaa",
+    "bbbbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaabbbbbbbbbbbaaabbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba",
+    "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ]
+}

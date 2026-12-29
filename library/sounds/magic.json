@@ -1,0 +1,10 @@
+{
+  "wave": "sine",
+  "freq": 300,
+  "to": 1400,
+  "time": 0.7,
+  "vibrato": 22,
+  "attack": 0.05,
+  "decay": 1.2,
+  "volume": 0.4
+}

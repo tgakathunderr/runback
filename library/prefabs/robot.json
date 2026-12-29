@@ -1,0 +1,6 @@
+{
+  "tags": ["friend"],
+  "mesh": "robot",
+  "character": {"radius": 0.34, "height": 1.42, "control": "script", "speed": 5},
+  "script": {"use": "wander", "follow": "player", "near": 2.6}
+}

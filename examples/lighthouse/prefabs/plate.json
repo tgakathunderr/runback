@@ -1,0 +1,4 @@
+{
+  "mesh": {"shape": "box", "size": [1.4, 0.1, 1.4], "color": "#c5442c", "glow": 0.15},
+  "body": {"trigger": true, "size": [1.1, 0.8, 1.1], "offset": [0, 0.4, 0]}
+}

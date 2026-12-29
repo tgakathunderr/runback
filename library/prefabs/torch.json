@@ -1,0 +1,4 @@
+{
+  "mesh": "torch",
+  "children": {"flame": {"prefab": "fire", "pos": [0, 0.68, 0.14], "scale": [0.45, 0.45, 0.45]}}
+}

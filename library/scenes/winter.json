@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "mode": "3d",
+    "sky": {"top": "#8fa9c8", "bottom": "#eef3f8", "clouds": 0.7},
+    "ambient": 0.5,
+    "fog": {"color": "#dce6f0", "near": 25, "far": 130},
+    "effects": {"bloom": 0.2, "ao": 0.6, "exposure": 0.9}
+  },
+  "entities": {
+    "sun": {"light": {"kind": "sun", "color": "#fff0dc", "power": 1.4, "dir": [-0.5, -0.6, -0.5]}},
+    "ground": {
+      "mesh": {"size": [120, 1, 120], "tile": [40, 40], "rough": 0.95, "color": "#ffffff", "texture": "snow"},
+      "body": "static",
+      "pos": [0, -0.5, 0]
+    },
+    "hero": {"prefab": "hero", "pos": [0, 0.9, 0]},
+    "cam": {"camera": {"follow": "hero", "offset": [0, 3.2, 7], "fov": 55}},
+    "tree_1": {"prefab": "fir_snowy", "pos": [6.5, 0, -11.258], "rot": [0, 0, 0]},
+    "tree_2": {"prefab": "fir_snowy", "pos": [2.894, 0, -14.718], "rot": [0, 77, 0]},
+    "tree_3": {"prefab": "fir_snowy", "pos": [1.777, 0, -16.907], "rot": [0, 154, 0]},
+    "tree_4": {"prefab": "fir_snowy", "pos": [-3.12, 0, -13.648], "rot": [0, 231, 0]},
+    "tree_5": {"prefab": "fir_snowy", "pos": [-4.944, 0, -15.217], "rot": [0, 308, 0]},
+    "tree_6": {"prefab": "fir_snowy", "pos": [-7.801, 0, -10.399], "rot": [0, 25, 0]},
+    "snow": {"prefab": "snowfall"}
+  }
+}

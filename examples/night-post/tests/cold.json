@@ -1,0 +1,9 @@
+{
+  "note": "Whoever walks past every fire freezes.",
+  "scene": "valley",
+  "seed": 1,
+  "steps": [
+    {"play": "left+down:1200", "expect": "w.vars.warmth < 0.5"},
+    {"play": "wait:1200", "until": "w.outcome", "expect": "w.outcome === 'lose'"}
+  ]
+}

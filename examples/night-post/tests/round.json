@@ -1,0 +1,21 @@
+{
+  "note": "All three letters, by way of a warm porch.",
+  "scene": "valley",
+  "seed": 1,
+  "steps": [
+    {
+      "play": "right+up:135 up:15 right+up:165 up:135 right+up:90 up:75 right+up:30 up:30 right+up:30 up:30 right:45 left:15 right+up:15 up:45 left+up:30 up:30",
+      "expect": ["w.vars.letters === 2", "w.get('valley_13_10/house').is('warm')", "w.vars.warmth > 0.5"]
+    },
+    {
+      "play": "right+down:90 down:15 right+down:15 down:390 right+down:120 down:165 right+down:135 down:90 right+down:75 down:45 right+down:15 right:30",
+      "expect": ["w.vars.letters === 1", "w.get('valley_13_10/house') === null"]
+    },
+    {"play": "wait:150", "expect": "w.vars.warmth === 1"},
+    {
+      "play": "right+down:75 right:45 right+up:795 right:15 up:200",
+      "until": "w.outcome",
+      "expect": ["w.outcome === 'win'", "w.vars.letters === 0"]
+    }
+  ]
+}
