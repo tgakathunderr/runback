@@ -26,13 +26,15 @@ The simulation is **deterministic**: the same scene, seed and inputs always give
 
 ## Start
 
-You need Node 22 or newer.
+You need Git and Node 22 or newer. There is nothing to install or build.
 
 ```sh
-node bin/runback.js new my-game --kind 2d
+git clone https://github.com/tgakathunderr/runback.git
+cd runback
+node bin/runback.js new ../my-game --kind 2d
 ```
 
-Then open your agent in `my-game`. The folder contains an `.mcp.json` that gives it the Runback tools and an `AGENTS.md` that tells it how to begin. Agents without MCP can use the same commands in a shell; `node bin/runback.js help` lists them.
+Then open your agent in `my-game`, next to the `runback` folder. The folder contains an `.mcp.json` that gives it the Runback tools and an `AGENTS.md` that tells it how to begin. Agents without MCP can use the same commands in a shell; `node bin/runback.js help` lists them.
 
 [Getting started](docs/getting-started.md) leads you from an empty folder to a finished small game.
 

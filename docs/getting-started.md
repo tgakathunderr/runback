@@ -2,7 +2,12 @@
 
 This makes a small 2D game: a hero, a coin and a flag to reach. Then it proves that the level can be won and turns it into a file you can send to someone.
 
-You need Node 22 or newer, and nothing else. Run the first command in the Runback folder.
+You need Git and Node 22 or newer. Get Runback and go into its folder:
+
+```sh
+git clone https://github.com/tgakathunderr/runback.git
+cd runback
+```
 
 ## 1. Make a project
 
