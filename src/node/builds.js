@@ -61,19 +61,19 @@ export const TARGETS = {
   } },
   mac: { doc: 'a Mac app', make: (bundle, host) => {
     const g = describe(bundle), image = iconOf(bundle, host), at = `${g.file}.app/Contents`;
-    return { files: [[`${g.slug}-mac.tar.gz`, tarball([{ name: `${at}/Info.plist`, data: macInfo(g) }, { name: `${at}/MacOS/run`, data: macRun(g), run: true }, { name: `${at}/Resources/index.html`, data: page(bundle, image).html }, { name: `${at}/Resources/icon.icns`, data: icns(image) }])]], note: 'It is not signed: the first time, people have to allow it under System Settings, Privacy & Security. It opens in Chrome, Edge or Brave as a window, otherwise as a page in the default browser.' };
+    return { files: [[`${g.slug}-mac.tar.gz`, tarball([{ name: `${at}/Info.plist`, data: macInfo(g) }, { name: `${at}/MacOS/run`, data: macRun(g), run: true }, { name: `${at}/Resources/index.html`, data: page(bundle, image).html }, { name: `${at}/Resources/icon.icns`, data: icns(image) }])]], note: 'Experimental: nobody has run this on a real Mac yet. It is not signed: the first time, people have to allow it under System Settings, Privacy & Security. It opens in Chrome, Edge or Brave as a window, otherwise as a page in the default browser.' };
   } },
   linux: { doc: 'a Linux package', make: (bundle, host) => {
     const g = describe(bundle), image = iconOf(bundle, host);
-    return { files: [[`${g.slug}-linux.tar.gz`, tarball([{ name: `${g.slug}/${g.slug}`, data: linuxRun(g), run: true }, { name: `${g.slug}/index.html`, data: page(bundle, image).html }, { name: `${g.slug}/icon.png`, data: png(image, 256) }])]], note: `Unpack it and run ${g.slug}/${g.slug}. It opens in Chrome, Chromium, Edge or Brave as a window, otherwise as a page in the default browser.` };
+    return { files: [[`${g.slug}-linux.tar.gz`, tarball([{ name: `${g.slug}/${g.slug}`, data: linuxRun(g), run: true }, { name: `${g.slug}/index.html`, data: page(bundle, image).html }, { name: `${g.slug}/icon.png`, data: png(image, 256) }])]], note: `Experimental: nobody has run this on a real Linux desktop yet. Unpack it and run ${g.slug}/${g.slug}. It opens in Chrome, Chromium, Edge or Brave as a window, otherwise as a page in the default browser.` };
   } },
   android: { doc: 'an Android Studio project', make: (bundle, host) => {
     const g = describe(bundle), image = iconOf(bundle, host);
-    return { files: [...Object.entries(android(g)), ['app/src/main/assets/index.html', page(bundle, image).html], ['app/src/main/res/mipmap-xxxhdpi/icon.png', png(image, 192)]], note: `Open the folder in Android Studio and press Run. The app is called ${g.id}; set "id" in runback.json before you publish it, because it can't change afterwards.` };
+    return { files: [...Object.entries(android(g)), ['app/src/main/assets/index.html', page(bundle, image).html], ['app/src/main/res/mipmap-xxxhdpi/icon.png', png(image, 192)]], note: `Experimental: nobody has compiled this yet. Open the folder in Android Studio and press Run. The app is called ${g.id}; set "id" in runback.json before you publish it, because it can't change afterwards.` };
   } },
   ios: { doc: 'an Xcode project for iPhone and iPad', make: (bundle, host) => {
     const g = describe(bundle), image = iconOf(bundle, host, STORE_ICON);
-    return { files: [...Object.entries(xcode(g)), ['Game/index.html', page(bundle, image).html], ['Game/Assets.xcassets/AppIcon.appiconset/icon.png', encodePng(opaque(image))]], note: 'Open Game.xcodeproj in Xcode 15 or newer on a Mac, choose your team under Signing & Capabilities, and press Run. Set "id" in runback.json before you publish it, because it can\'t change afterwards.' };
+    return { files: [...Object.entries(xcode(g)), ['Game/index.html', page(bundle, image).html], ['Game/Assets.xcassets/AppIcon.appiconset/icon.png', encodePng(opaque(image))]], note: 'Experimental: nobody has compiled this yet. Open Game.xcodeproj in Xcode 15 or newer on a Mac, choose your team under Signing & Capabilities, and press Run. Set "id" in runback.json before you publish it, because it can\'t change afterwards.' };
   } },
 };
 /** What the maker of a game for several people should know about playing online. */

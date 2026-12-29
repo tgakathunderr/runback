@@ -2,6 +2,8 @@
 
 A game engine whose user is an AI agent.
 
+> **Version 0.1.0-beta.** Games for the web and Windows work and are tested, so far only in Microsoft Edge. Builds for Mac, Linux, Android and iPhone are experimental. File formats and commands may still change.
+
 Unity and Unreal are built around a person looking at an editor. In Runback the agent comes first: it builds the game by changing small text files, plays it by writing down button presses, sees it through pictures or text maps, and rewinds it when something goes wrong. A person can join in on a local web page: watch, play, scrub through time, and move things around by hand.
 
 It has 3D and 2D rendering with light that bounces between surfaces, worlds too large to load at once, physics, cars, water and wind, animated characters, pathfinding, particles, sound, menus, an interface in several languages, online multiplayer, saved games, scripting, tests, a profiler, and builds for the web, Windows, Mac, Linux, Android and iPhone. It is plain JavaScript with **no dependencies and no build step**. The whole engine is about 1.2 MB of source, and a finished game is a single HTML file from about 390 KB (142 KB gzipped).
@@ -31,6 +33,8 @@ node bin/runback.js new my-game --kind 2d
 ```
 
 Then open your agent in `my-game`. The folder contains an `.mcp.json` that gives it the Runback tools and an `AGENTS.md` that tells it how to begin. Agents without MCP can use the same commands in a shell; `node bin/runback.js help` lists them.
+
+[Getting started](docs/getting-started.md) leads you from an empty folder to a finished small game.
 
 To watch, to play the game yourself, or to arrange its scenes with the mouse:
 
@@ -72,7 +76,7 @@ A mistake in a formula is found before the game starts, with a hint about what t
 
 You can start from a finished game instead: `--kind emberwood`, `--kind lighthouse`, `--kind wrecking-pier`, `--kind two-lanterns`, `--kind night-post` or `--kind last-ferry`.
 
-To give the game to people, `export` makes one HTML file. `--as app`, `windows`, `mac`, `linux`, `android` or `ios` makes the other kinds:
+To give the game to people, `export` makes one HTML file. `--as app`, `windows`, `mac`, `linux`, `android` or `ios` makes the other kinds. The last four are experimental; see [Building a game](docs/building.md).
 
 ```sh
 node bin/runback.js export --as windows --project my-game
@@ -159,7 +163,7 @@ test beatable: FAIL
 | Saved games | `w.saved` keeps progress and records between visits, and tests can start from a given save |
 | Sound | Effects and tunes described in a few numbers or notes, or recordings (MP3, OGG, WAV, M4A). Sounds can have a place in the world |
 | Assets | Models from parts, lathe profiles or height maps that can be painted, or imported from glTF with textures, skeletons and clips; pixel art as text, PNG, procedural patterns |
-| Builds | Web page, installable web app that works offline, Windows `.exe`, Mac app, Linux program, Android Studio project, Xcode project for iPhone and iPad |
+| Builds | Web page, installable web app that works offline, Windows `.exe`. Experimental: Mac app, Linux program, Android Studio project, Xcode project for iPhone and iPad |
 | Input | Keyboard, mouse, touch, gamepad, all reduced to the same named actions an agent presses |
 | Scripts | Plain JavaScript modules with hooks such as `update`, `onHit` and `onEnter` |
 | Library | About 250 ready-made things to copy into a game: plants, buildings, props, pickups, doors, heroes, enemies, vehicles, effects, textures, skies, 2D art, menus, sounds, music and behaviour |
@@ -187,7 +191,7 @@ Runback has a part for each of the main jobs that Unity and Unreal do, but those
 - **It doesn't look like a film.** Bounced light is soft and coarse: it is worked out in cells of half a metre to one and a half, only things that stand still pass it on, and a little can leak where walls only touch at a corner. Reflections show only what is in the picture; for the rest, such as the back of things, they show the sky. There is no ray tracing. Distant models get simpler, but they never merge into one, so a view over a whole city needs fog.
 - **There is a limit to what can happen in one place.** Measured on one laptop, with 16.7 ms available per tick at 60 ticks a second: 100 animated people take about 5 ms, 5,000 pieces of scenery 4 ms, a thousand balls that roll and collide 8 ms, a pit full of 500 tumbling boxes 10 to 11 ms, and one full of a thousand balls 11 to 14 ms. 700 boxes take 15 to 16 ms, which is the limit, and a thousand in one pit take 23 to 24 ms until they settle, which is too much. Things that have come to rest cost almost nothing. A world of 40,000 areas with 2.4 million things keeps about a thousand of them in memory and takes 1 to 2 ms, up to 7 when areas come and go, and about 0.1 s in its very first tick.
 - **No console builds.** PlayStation, Switch and Xbox need development kits that only their makers can license to you.
-- **Some builds are untested on real devices.** The web page, the web app and the Windows program were run. For Linux and Mac, the start scripts were run in a shell on Windows with a stand-in for the browser, and the page they hand over was run in a real one, but nobody has started them on a Linux desktop or a Mac yet. The Android and iPhone projects were only checked for correct structure: nobody has compiled them yet. No program is signed, so systems warn before the first start.
+- **Some builds are untested on real devices.** The web page, the web app and the Windows program were run, in Microsoft Edge only: not yet in Firefox or Safari, on a phone, or with a real gamepad. For Linux and Mac, the start scripts were run in a shell on Windows with a stand-in for the browser, and the page they hand over was run in a real one, but nobody has started them on a Linux desktop or a Mac yet. The Android and iPhone projects were only checked for correct structure: nobody has compiled them yet. No program is signed, so systems warn before the first start.
 - **Triangle-mesh colliders are for scenery only.** Moving bodies use primitive or convex shapes, or up to 64 of them together (`"shape": "parts"`). An imported model that moves collides as one solid shape around it.
 - **The studio is not a modelling program.** It edits every kind of file, but a finely shaped model or a recorded performance comes from Blender or the like, as glTF. The library is a start, in one plain style; there is no store with thousands of assets from other people.
 - **Scripts are not sandboxed.** A project's scripts run with the same rights as any other program you start, as in other engines. Don't open projects you don't trust. The studio answers only to your own computer, but trusts everybody who is signed in to it.
@@ -195,8 +199,8 @@ Runback has a part for each of the main jobs that Unity and Unreal do, but those
 
 ## Working on the engine
 
-See [AGENTS.md](AGENTS.md). `npm test` runs the tests, `npm run coverage` measures them and `npm run docs` rebuilds the manual.
+See [AGENTS.md](AGENTS.md). `npm test` runs the tests, `npm run coverage` measures them and `npm run docs` rebuilds the manual. [CHANGELOG.md](CHANGELOG.md) says what each version brought.
 
 The search in `explore` follows the idea of [Go-Explore](https://arxiv.org/abs/2004.12919) (Ecoffet et al., 2021): remember every distinct situation, return to it exactly, and branch from there.
 
-MIT licence.
+[MIT licence](LICENSE).

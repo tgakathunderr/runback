@@ -305,6 +305,7 @@ Online: host serves the game. Someone opens a room and shares the link. Each per
   ios      a project for Xcode on a Mac, for iPhone and iPad and the App Store.
 The icon is a picture of the first scene. Choose your own with {"icon": "a-sprite"} in runback.json. {"id": "com.example.mygame"} is the game's identifier in app stores.
 "size" in runback.json decides whether phones hold the game sideways or upright. Touch buttons appear for the inputs your scripts use.
+mac, linux, android and ios are experimental: nobody has tried them on a real device yet. Say so to whoever asked for one.
 Programs are not signed. That takes a certificate of the person who publishes them, and without it systems warn before the first start.
 Online games need {"server": "wss://play.example.com"} in everything but the page that host serves.`,
   testing: () => `tests/<name>.json: {"scene": "main", "steps": [{"play": "right:60", "expect": ["w.get('hero').pos[0] > 4"]}, {"play": "wait:600", "until": "w.outcome", "expect": "w.outcome === 'win'"}]}
